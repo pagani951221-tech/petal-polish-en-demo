@@ -15,7 +15,8 @@ pearl.jpg    / @julia_2501    / https://unsplash.com/photos/mciNDxIq4J0
 tools.jpg    / @pixelesse     / https://unsplash.com/photos/vZrRwTOrIL0
 
 nails-base.png and nails-shine.png are the nail shading and highlights taken out of nude.jpg, so the page can recolour the nails.
-hero.jpg and soft.jpg are not used on the page.
+hand.jpg is soft.jpg cropped for phones. hand-shade, hand-shine and hand-chrome.webp are the light and dark of its nails, made from the same photo, so the colour can change there too.
+hero.jpg is shown on phones only. hand-base.webp is not used on the page.
 
 Fonts: Jost (SIL Open Font License, via Google Fonts)
 Nail tip drawings: hand-written SVG for this demo.

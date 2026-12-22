@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Petal &amp; Polish, gel and builder gel nails (fictional demo)</title>
 <meta name="description" content="Demo website for a fictional nail salon: a chart of 60 gel colours you can try on a hand, a full price list with times, and opening hours. Not a real business.">
 <meta name="robots" content="noindex">
@@ -10,7 +10,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="preload" as="image" href="img/hand.jpg" media="(max-width:600px)">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -90,14 +92,19 @@
       <label style="color:#FAFAFA"><input class="sr" type="radio" name="shade" value="White" data-n="60"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>60<i class="sr"> White</i></span></label>
     </fieldset>
 
+    <div class="near" role="img" aria-label="An open hand with short nails painted in the colour you picked">
+      <svg viewBox="0 500 1100 1000" aria-hidden="true"><filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter><g id="paint-near"><path d="M166.2 1124.3L172.4 1117.7L181.8 1113.0L191.9 1110.0L201.5 1107.9L211.7 1105.8L221.2 1106.4L227.4 1113.5L231.9 1122.4L235.7 1131.5L238.9 1140.8L241.6 1150.4L244.2 1160.0L246.7 1169.7L249.3 1179.5L252.2 1189.2L255.0 1198.9L257.2 1208.6L258.1 1218.3L257.4 1228.1L254.6 1237.6L249.6 1246.2L242.3 1252.9L232.9 1257.2L222.7 1259.2L212.7 1258.8L203.8 1255.6L196.8 1249.3L191.8 1240.3L188.1 1230.3L185.0 1220.6L182.4 1211.0L180.2 1201.6L178.1 1192.2L176.2 1182.8L174.1 1173.2L172.0 1163.5L169.4 1153.4L166.6 1143.1L164.8 1133.0Z" filter="url(#soft)"/><path d="M249.2 968.2L253.9 956.8L261.6 947.6L271.2 941.3L282.7 936.2L295.2 931.9L307.2 930.7L317.2 934.8L325.3 943.2L332.2 953.7L338.4 964.5L344.2 975.1L350.0 985.5L355.9 995.8L362.1 1006.0L368.5 1016.3L374.6 1026.9L379.5 1037.9L383.2 1049.5L385.3 1061.5L385.5 1073.8L382.2 1084.7L374.5 1093.2L364.3 1100.7L353.1 1107.4L341.6 1111.6L330.6 1110.8L320.7 1104.7L312.1 1095.8L304.6 1086.1L297.7 1076.1L291.1 1066.0L284.7 1055.9L278.6 1045.7L272.6 1035.4L266.8 1024.8L261.1 1014.0L255.7 1002.9L251.1 991.5L248.5 979.9Z"/><path d="M400.0 941.1L406.7 929.3L416.0 921.0L426.4 912.8L437.9 903.6L449.8 896.7L461.6 895.3L472.8 900.1L483.3 908.6L492.9 918.5L501.7 928.7L509.9 939.1L517.7 949.6L525.5 960.2L533.4 970.7L541.7 981.0L550.3 991.2L558.7 1001.7L565.9 1012.8L571.3 1025.2L572.9 1038.3L569.1 1050.7L561.1 1061.3L550.6 1069.4L538.4 1074.9L525.3 1078.2L511.9 1079.3L499.3 1077.0L488.3 1070.2L478.4 1060.7L468.9 1051.1L459.8 1041.4L451.0 1031.6L442.5 1021.6L434.2 1011.4L426.3 1000.8L418.6 989.9L411.6 978.5L405.6 966.6L401.0 954.0Z"/><path d="M710.1 953.5L717.2 944.7L726.4 937.3L735.9 930.2L745.8 922.7L756.7 916.7L767.3 917.8L777.2 923.9L786.5 931.7L795.4 939.8L803.9 948.0L812.0 956.4L819.9 965.0L827.6 973.9L835.2 983.0L842.9 992.4L850.4 1002.2L857.1 1012.3L862.0 1022.8L864.3 1033.9L863.1 1045.3L858.7 1056.5L851.6 1066.4L842.3 1074.1L831.4 1078.3L819.5 1079.1L807.2 1078.5L795.9 1075.5L786.3 1069.1L777.8 1060.7L769.8 1051.8L762.0 1042.8L754.4 1033.7L746.9 1024.6L739.5 1015.4L732.2 1006.1L725.2 996.5L718.6 986.5L712.8 976.0L709.2 964.8Z"/><path d="M833.7 817.6L840.8 814.7L850.5 815.4L858.7 818.2L865.8 822.3L872.4 827.2L878.5 832.7L884.2 838.7L889.4 845.2L894.1 852.1L898.3 859.3L901.9 866.9L905.2 874.7L908.2 882.4L911.1 890.0L914.1 897.2L917.2 904.4L920.7 912.1L924.5 920.7L928.2 930.0L928.6 936.8L923.2 937.8L915.4 934.8L907.4 930.3L899.5 926.3L891.9 923.0L884.9 919.2L878.9 914.0L873.7 907.5L869.1 900.3L864.8 892.9L860.7 885.5L856.8 878.3L853.1 871.0L849.5 863.6L846.1 856.2L842.9 848.6L839.7 840.9L836.7 832.9L833.8 824.6Z" filter="url(#soft)"/></g></svg><i class="n-shade"></i><i class="n-shine"></i><i class="n-chrome"></i>
+    </div>
+    <div class="bar" id="bar" aria-hidden="true"></div>
+    <p class="hint">Slide the tips or the strip of colours.</p>
     <div class="hand">
       <svg class="photo" viewBox="0 250 1100 344" preserveAspectRatio="xMinYMid slice" role="img" aria-label="A hand with short nails painted in the colour you picked">
         <defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2=".55"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".3" stop-color="#fff" stop-opacity=".1"/><stop offset=".46" stop-color="#fff" stop-opacity=".9"/><stop offset=".6" stop-color="#fff" stop-opacity=".12"/><stop offset=".8" stop-color="#000" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient></defs>
-        <image href="img/nude.jpg" width="1100" height="734"/>
-        <image href="img/nails-base.png" width="1100" height="734"/>
+        <image data-href="img/nude.jpg" width="1100" height="734"/>
+        <image data-href="img/nails-base.png" width="1100" height="734"/>
         <g id="paint"><path d="M509.0 360.7C507.9 354.9 510.2 350.3 512.7 346.0C515.2 341.7 519.4 337.2 524.0 334.7C528.6 332.2 535.2 330.6 540.0 331.0C544.8 331.4 548.7 333.8 552.7 337.3C556.7 340.8 560.7 347.3 564.0 352.0C567.3 356.7 570.2 361.2 572.7 365.3C575.1 369.4 578.7 373.3 578.7 376.7C578.7 380.0 576.2 382.4 572.7 385.3C569.1 388.2 562.7 391.2 557.3 394.0C552.0 396.8 545.1 402.1 540.7 402.3C536.2 402.6 534.2 398.9 530.7 395.3C527.1 391.7 522.9 386.4 519.3 380.7C515.7 374.9 510.1 366.4 509.0 360.7Z"/><path d="M462.0 484.0C460.9 477.7 463.0 473.3 465.3 469.3C467.7 465.3 471.7 462.1 476.0 460.0C480.3 457.9 486.2 456.0 491.3 456.7C496.4 457.3 501.4 460.6 506.7 464.0C511.9 467.4 518.0 472.6 522.7 477.3C527.3 482.1 531.6 488.3 534.7 492.7C537.7 497.0 540.7 499.8 541.0 503.3C541.3 506.9 539.7 510.0 536.7 514.0C533.6 518.0 528.4 523.1 522.7 527.3C516.9 531.6 507.6 539.3 502.0 539.7C496.4 540.0 494.3 534.7 489.3 529.3C484.3 523.9 476.6 514.9 472.0 507.3C467.4 499.8 463.1 490.3 462.0 484.0Z"/><path d="M368.7 499.3C367.0 493.6 368.9 488.3 370.7 484.0C372.4 479.7 375.4 475.7 379.3 473.3C383.2 470.9 389.0 469.6 394.0 469.7C399.0 469.8 404.1 471.3 409.3 474.0C414.6 476.7 420.7 481.8 425.3 486.0C430.0 490.2 434.3 495.4 437.3 499.3C440.3 503.2 442.9 505.8 443.3 509.3C443.8 512.9 442.6 516.3 440.0 520.7C437.4 525.0 432.3 531.3 428.0 535.3C423.7 539.4 418.9 545.0 414.0 545.0C409.1 545.0 404.2 539.7 398.7 535.3C393.1 530.9 385.7 524.7 380.7 518.7C375.7 512.7 370.3 505.1 368.7 499.3Z"/><path d="M242.3 522.7C240.0 518.0 242.4 514.4 244.0 511.3C245.6 508.2 248.3 505.7 252.0 504.0C255.7 502.3 261.1 500.8 266.0 501.0C270.9 501.2 276.3 503.2 281.3 505.3C286.3 507.5 291.8 510.9 296.0 514.0C300.2 517.1 304.5 521.1 306.7 524.0C308.8 526.9 309.4 528.1 309.0 531.3C308.6 534.6 307.2 539.0 304.0 543.3C300.8 547.7 294.7 555.8 290.0 557.3C285.3 558.9 281.3 555.7 276.0 552.7C270.7 549.7 263.6 544.3 258.0 539.3C252.4 534.3 244.7 527.3 242.3 522.7Z"/></g>
         <g id="metal-coat"><path d="M509.0 360.7C507.9 354.9 510.2 350.3 512.7 346.0C515.2 341.7 519.4 337.2 524.0 334.7C528.6 332.2 535.2 330.6 540.0 331.0C544.8 331.4 548.7 333.8 552.7 337.3C556.7 340.8 560.7 347.3 564.0 352.0C567.3 356.7 570.2 361.2 572.7 365.3C575.1 369.4 578.7 373.3 578.7 376.7C578.7 380.0 576.2 382.4 572.7 385.3C569.1 388.2 562.7 391.2 557.3 394.0C552.0 396.8 545.1 402.1 540.7 402.3C536.2 402.6 534.2 398.9 530.7 395.3C527.1 391.7 522.9 386.4 519.3 380.7C515.7 374.9 510.1 366.4 509.0 360.7Z"/><path d="M462.0 484.0C460.9 477.7 463.0 473.3 465.3 469.3C467.7 465.3 471.7 462.1 476.0 460.0C480.3 457.9 486.2 456.0 491.3 456.7C496.4 457.3 501.4 460.6 506.7 464.0C511.9 467.4 518.0 472.6 522.7 477.3C527.3 482.1 531.6 488.3 534.7 492.7C537.7 497.0 540.7 499.8 541.0 503.3C541.3 506.9 539.7 510.0 536.7 514.0C533.6 518.0 528.4 523.1 522.7 527.3C516.9 531.6 507.6 539.3 502.0 539.7C496.4 540.0 494.3 534.7 489.3 529.3C484.3 523.9 476.6 514.9 472.0 507.3C467.4 499.8 463.1 490.3 462.0 484.0Z"/><path d="M368.7 499.3C367.0 493.6 368.9 488.3 370.7 484.0C372.4 479.7 375.4 475.7 379.3 473.3C383.2 470.9 389.0 469.6 394.0 469.7C399.0 469.8 404.1 471.3 409.3 474.0C414.6 476.7 420.7 481.8 425.3 486.0C430.0 490.2 434.3 495.4 437.3 499.3C440.3 503.2 442.9 505.8 443.3 509.3C443.8 512.9 442.6 516.3 440.0 520.7C437.4 525.0 432.3 531.3 428.0 535.3C423.7 539.4 418.9 545.0 414.0 545.0C409.1 545.0 404.2 539.7 398.7 535.3C393.1 530.9 385.7 524.7 380.7 518.7C375.7 512.7 370.3 505.1 368.7 499.3Z"/><path d="M242.3 522.7C240.0 518.0 242.4 514.4 244.0 511.3C245.6 508.2 248.3 505.7 252.0 504.0C255.7 502.3 261.1 500.8 266.0 501.0C270.9 501.2 276.3 503.2 281.3 505.3C286.3 507.5 291.8 510.9 296.0 514.0C300.2 517.1 304.5 521.1 306.7 524.0C308.8 526.9 309.4 528.1 309.0 531.3C308.6 534.6 307.2 539.0 304.0 543.3C300.8 547.7 294.7 555.8 290.0 557.3C285.3 558.9 281.3 555.7 276.0 552.7C270.7 549.7 263.6 544.3 258.0 539.3C252.4 534.3 244.7 527.3 242.3 522.7Z"/></g>
-        <image id="shine" href="img/nails-shine.png" width="1100" height="734"/>
+        <image id="shine" data-href="img/nails-shine.png" width="1100" height="734"/>
       </svg>
       <div class="pick">
         <p class="shade" id="shade"></p>
@@ -142,11 +149,11 @@
   <section id="sets" class="sets">
     <h2>Sets people ask for</h2>
     <div class="wall">
-      <figure class="g-mauve"><img src="img/mauve.jpg" alt="Mauve gel nails on a white knitted jumper, one white and one silver glitter" width="1100" height="1101" loading="lazy"><figcaption>Glitter on one nail, $52, 1 h 5 min</figcaption></figure>
-      <figure class="g-tortoise"><img src="img/tortoise.jpg" alt="Glossy black and tortoiseshell nails against a grey background" width="1100" height="1650" loading="lazy"><figcaption>Two tortoiseshell nails on black, $56, 1 h 10 min</figcaption></figure>
-      <figure class="g-french"><img src="img/french.jpg" alt="Natural nails with narrow white French tips, holding a daisy" width="1100" height="1650" loading="lazy"><figcaption>French tips, $58, 1 h 15 min</figcaption></figure>
-      <figure class="g-chrome"><img src="img/chrome.jpg" alt="Almond nails with a pink chrome finish in front of orange flowers" width="1100" height="1650" loading="lazy"><figcaption>Chrome on almond, $63, 1 h 25 min</figcaption></figure>
-      <figure class="g-pearl"><img src="img/pearl.jpg" alt="Pink nails with raised pearl shell pattern and small gold beads" width="1100" height="1650" loading="lazy"><figcaption>Shell pattern and gold beads, three nails, $60, 1 h 15 min</figcaption></figure>
+      <figure class="g-mauve"><img src="img/mauve.jpg" alt="Mauve gel nails on a white knitted jumper, one white and one silver glitter" width="1100" height="1101" loading="lazy"><figcaption><b>Glitter on one nail<i>, </i></b><span>$52<i>, </i></span><span>1 h 5 min</span></figcaption></figure>
+      <figure class="g-tortoise"><img src="img/tortoise.jpg" alt="Glossy black and tortoiseshell nails against a grey background" width="1100" height="1650" loading="lazy"><figcaption><b>Two tortoiseshell nails on black<i>, </i></b><span>$56<i>, </i></span><span>1 h 10 min</span></figcaption></figure>
+      <figure class="g-french"><img src="img/french.jpg" alt="Natural nails with narrow white French tips, holding a daisy" width="1100" height="1650" loading="lazy"><figcaption><b>French tips<i>, </i></b><span>$58<i>, </i></span><span>1 h 15 min</span></figcaption></figure>
+      <figure class="g-chrome"><img src="img/chrome.jpg" alt="Almond nails with a pink chrome finish in front of orange flowers" width="1100" height="1650" loading="lazy"><figcaption><b>Chrome on almond<i>, </i></b><span>$63<i>, </i></span><span>1 h 25 min</span></figcaption></figure>
+      <figure class="g-pearl"><img src="img/pearl.jpg" alt="Pink nails with raised pearl shell pattern and small gold beads" width="1100" height="1650" loading="lazy"><figcaption><b>Shell pattern and gold beads, three nails<i>, </i></b><span>$60<i>, </i></span><span>1 h 15 min</span></figcaption></figure>
     </div>
   </section>
 
@@ -170,11 +177,13 @@
     </table>
     <p>Studio 2, 18 Sample Row, Petal Lane (made-up address). Appointments only, there are four chairs. The last full set starts two hours before closing.</p>
   </section>
+  <img class="end" src="img/hero.jpg" alt="A hand with almond nails in clear pink, held against a white cotton sleeve" width="1400" height="1866" loading="lazy">
 </main>
 
 <footer>
   <p><strong>Petal &amp; Polish is a concept demo, not a real business.</strong> The name, address, hours, services and prices are sample content. Photos are from <a href="https://unsplash.com">Unsplash</a>, credited in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
 </footer>
-<script src="chart.js?v=2"></script>
+<script src="chart.js?v=3"></script>
+<script src="look.js?v=3"></script>
 </body>
 </html>
