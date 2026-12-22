@@ -1,220 +1,180 @@
 <!DOCTYPE html>
-<html lang="en" class="pre">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Petal &amp; Polish — Nail studio · Concept demo</title>
-<meta name="description" content="Concept demo website for a fictional small nail studio. Not a real business.">
+<title>Petal &amp; Polish, gel and builder gel nails (fictional demo)</title>
+<meta name="description" content="Demo website for a fictional nail salon: a chart of 60 gel colours you can try on a hand, a full price list with times, and opening hours. Not a real business.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F6ECE9">
-<script>try{if(sessionStorage.getItem('pp-intro'))document.documentElement.classList.add('seen')}catch(e){}</script>
+<meta name="theme-color" content="#F1F3F6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero.jpg">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-<div class="intro" aria-hidden="true">
-  <div class="intro-in">
-    <svg class="intro-nail" viewBox="0 0 200 310" width="92">
-      <defs><clipPath id="in-clip"><path d="M40 270V140C40 70 82 20 100 12C118 20 160 70 160 140V270C160 302 40 302 40 270Z"/></clipPath></defs>
-      <path class="in-fill" d="M40 270V140C40 70 82 20 100 12C118 20 160 70 160 140V270C160 302 40 302 40 270Z"/>
-      <g clip-path="url(#in-clip)"><rect class="in-gloss" x="-40" y="-20" width="34" height="360" transform="rotate(14 100 150)"/></g>
-      <path class="in-hl" d="M64 248C58 190 60 112 88 52"/>
-      <path class="in-line" pathLength="1" d="M40 270V140C40 70 82 20 100 12C118 20 160 70 160 140V270C160 302 40 302 40 270Z"/>
-    </svg>
-    <p class="intro-mark"><span>Petal <em>&amp;</em> Polish</span></p>
-    <p class="intro-sub"><span>Nail studio · Concept demo</span></p>
-  </div>
-</div>
-<div class="progress" aria-hidden="true"><i></i></div>
-<div class="cursor hide" aria-hidden="true"><i class="c-dot"></i><i class="c-ring"><span>View</span></i></div>
-
-<header class="nav">
-  <a class="brand" href="#top">Petal <em>&amp;</em> Polish</a>
-  <nav aria-label="Main">
-    <a href="#craft">Shape · Colour · Finish</a>
-    <a href="#design">Design your set</a>
-    <a href="#visit">Visit</a>
-  </nav>
-  <a class="btn btn-sm mag" href="#design">Book a set</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="tip" viewBox="30 4 140 296"><path id="tip-path" fill="currentColor" stroke="#1B1F24" stroke-opacity=".28" stroke-width="3"/><g id="tip-shine"></g></symbol>
+</svg>
+<a class="skip" href="#prices">Skip to prices</a>
+<header>
+  <p class="brand">Petal &amp; Polish</p><p class="demo">Fictional demo</p>
+  <nav aria-label="Main"><a href="#prices">Prices</a><a href="#sets">Sets</a><a href="#before">Before you come</a><a href="#hours">Hours</a></nav>
 </header>
 
-<main id="top">
-  <!-- HERO -->
-  <section class="hero">
-    <p class="eyebrow hero-eye reveal"><span class="dot"></span>Concept demo · fictional nail studio</p>
-    <h1 class="lines">
-      <span><span>Ten tiny</span></span>
-      <span><span><em>canvases,</em></span></span>
-      <span><span>done slowly.</span></span>
-    </h1>
-    <figure class="hero-img">
-      <img src="img/hero.jpg" alt="A hand with soft pink almond nails resting on white linen" width="1400" height="1866" fetchpriority="high">
-    </figure>
-    <div class="hero-foot reveal">
-      <p class="lead">A four-chair studio for gel manicures, soft builder sets and quiet nail art. One client per artist, no rushing, no harsh drills.</p>
-      <div class="cta">
-        <a class="btn mag" href="#design">Design your set</a>
-        <a class="link" href="#craft">How a set is made ↓</a>
-      </div>
-    </div>
-    <ul class="hero-swatches reveal" aria-label="This season's colours">
-      <li style="--c:#E7B2B8">Petal</li><li style="--c:#7A1F48">Berry</li><li style="--c:#D4AE96">Latte</li><li style="--c:#F4EEE8">Milk</li><li style="--c:#27304A">Midnight</li>
-    </ul>
-  </section>
+<main>
+  <h1>Gel and builder gel nails</h1>
 
-  <!-- SIGNATURE: pinned Shape · Colour · Finish -->
-  <section class="craft" id="craft" aria-label="Shape, colour and finish">
-    <div class="craft-pin">
-      <p class="craft-words" aria-hidden="true"><span class="w on">Shape</span><i>·</i><span class="w">Colour</span><i>·</i><span class="w">Finish</span></p>
-      <div class="craft-nail">
-        <div class="nail-box">
-          <svg class="finger" viewBox="0 0 200 400" aria-hidden="true"><path d="M18 400V196C18 150 52 128 100 128C148 128 182 150 182 196V400Z"/></svg>
-          <div class="nl-stack" id="nl-stack" aria-hidden="true"></div>
-        </div>
-        <p class="nl-label" id="nl-label">Almond · Petal · Gloss</p>
-      </div>
-      <div class="craft-steps">
-        <article class="cs on"><b>01 — Shape</b><h2>Filed by hand, <em>never</em> clipped.</h2><p>Almond, square, oval or coffin. We shape to your nail beds first, so the set grows out softly.</p></article>
-        <article class="cs"><b>02 — Colour</b><h2>Five shades, <em>mixed</em> by us.</h2><p>A short, seasonal palette instead of a wall of four hundred bottles. Easier to choose, easier to love.</p></article>
-        <article class="cs"><b>03 — Finish</b><h2>Gloss, matte or <em>chrome.</em></h2><p>The last layer decides how the light lands. Every finish is cured and sealed to last about three weeks.</p></article>
-      </div>
-      <div class="craft-photos">
-        <button class="cp zoomable" data-full="img/chrome.jpg" aria-label="Enlarge photo: chrome almond nails among orange flowers"><img src="img/chrome.jpg" alt="" width="1100" height="1650" loading="lazy"></button>
-        <button class="cp zoomable" data-full="img/mauve.jpg" aria-label="Enlarge photo: mauve, white and silver glitter nails"><img src="img/mauve.jpg" alt="" width="1100" height="1101" loading="lazy"></button>
-        <button class="cp zoomable" data-full="img/tortoise.jpg" aria-label="Enlarge photo: glossy black and tortoiseshell nails"><img src="img/tortoise.jpg" alt="" width="1100" height="1650" loading="lazy"></button>
-      </div>
-    </div>
-  </section>
+  <form class="chart" id="chart" aria-label="Colour chart">
+    <fieldset class="tips">
+      <legend class="sr">Colour, 60 to choose from</legend>
+      <label style="color:#F5EFE9"><input class="sr" type="radio" name="shade" value="Milk" data-n="1"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>1<i class="sr"> Milk</i></span></label>
+      <label style="color:#EADBCB"><input class="sr" type="radio" name="shade" value="Oat" data-n="2"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>2<i class="sr"> Oat</i></span></label>
+      <label style="color:#F0D9D0"><input class="sr" type="radio" name="shade" value="Shell" data-n="3"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>3<i class="sr"> Shell</i></span></label>
+      <label style="color:#F1CFCB"><input class="sr" type="radio" name="shade" value="Ballet" data-n="4"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>4<i class="sr"> Ballet</i></span></label>
+      <label style="color:#E9BDB9"><input class="sr" type="radio" name="shade" value="Blush" data-n="5"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>5<i class="sr"> Blush</i></span></label>
+      <label style="color:#DDA3A5"><input class="sr" type="radio" name="shade" value="Rosewater" data-n="6"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>6<i class="sr"> Rosewater</i></span></label>
+      <label style="color:#E08FA0"><input class="sr" type="radio" name="shade" value="Peony" data-n="7"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>7<i class="sr"> Peony</i></span></label>
+      <label style="color:#EC7FA6"><input class="sr" type="radio" name="shade" value="Bubblegum" data-n="8"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>8<i class="sr"> Bubblegum</i></span></label>
+      <label style="color:#D43D7F"><input class="sr" type="radio" name="shade" value="Fuchsia" data-n="9"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>9<i class="sr"> Fuchsia</i></span></label>
+      <label style="color:#B8245A"><input class="sr" type="radio" name="shade" value="Raspberry" data-n="10"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>10<i class="sr"> Raspberry</i></span></label>
+      <label style="color:#F3BE95"><input class="sr" type="radio" name="shade" value="Apricot" data-n="11"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>11<i class="sr"> Apricot</i></span></label>
+      <label style="color:#F2A183"><input class="sr" type="radio" name="shade" value="Peach" data-n="12"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>12<i class="sr"> Peach</i></span></label>
+      <label style="color:#EC6F5B"><input class="sr" type="radio" name="shade" value="Coral" data-n="13"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>13<i class="sr"> Coral</i></span></label>
+      <label style="color:#EE7B3A"><input class="sr" type="radio" name="shade" value="Papaya" data-n="14"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>14<i class="sr"> Papaya</i></span></label>
+      <label style="color:#F0A52E"><input class="sr" type="radio" name="shade" value="Marigold" data-n="15"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>15<i class="sr"> Marigold</i></span></label>
+      <label style="color:#F5DD90"><input class="sr" type="radio" name="shade" value="Butter" data-n="16"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>16<i class="sr"> Butter</i></span></label>
+      <label style="color:#D3AE92"><input class="sr" type="radio" name="shade" value="Latte" data-n="17"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>17<i class="sr"> Latte</i></span></label>
+      <label style="color:#B98259"><input class="sr" type="radio" name="shade" value="Caramel" data-n="18"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>18<i class="sr"> Caramel</i></span></label>
+      <label style="color:#93593A"><input class="sr" type="radio" name="shade" value="Toffee" data-n="19"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>19<i class="sr"> Toffee</i></span></label>
+      <label style="color:#5E382B"><input class="sr" type="radio" name="shade" value="Cocoa" data-n="20"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>20<i class="sr"> Cocoa</i></span></label>
+      <label style="color:#DB2B27"><input class="sr" type="radio" name="shade" value="Poppy" data-n="21"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>21<i class="sr"> Poppy</i></span></label>
+      <label style="color:#C0141F"><input class="sr" type="radio" name="shade" value="Post box" data-n="22" checked><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>22<i class="sr"> Post box</i></span></label>
+      <label style="color:#9E1027"><input class="sr" type="radio" name="shade" value="Cherry" data-n="23"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>23<i class="sr"> Cherry</i></span></label>
+      <label style="color:#7B1226"><input class="sr" type="radio" name="shade" value="Garnet" data-n="24"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>24<i class="sr"> Garnet</i></span></label>
+      <label style="color:#571322"><input class="sr" type="radio" name="shade" value="Burgundy" data-n="25"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>25<i class="sr"> Burgundy</i></span></label>
+      <label style="color:#4A1B37"><input class="sr" type="radio" name="shade" value="Damson" data-n="26"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>26<i class="sr"> Damson</i></span></label>
+      <label style="color:#6C2A58"><input class="sr" type="radio" name="shade" value="Plum" data-n="27"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>27<i class="sr"> Plum</i></span></label>
+      <label style="color:#8B3E6F"><input class="sr" type="radio" name="shade" value="Mulberry" data-n="28"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>28<i class="sr"> Mulberry</i></span></label>
+      <label style="color:#B071A8"><input class="sr" type="radio" name="shade" value="Orchid" data-n="29"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>29<i class="sr"> Orchid</i></span></label>
+      <label style="color:#CDB4DB"><input class="sr" type="radio" name="shade" value="Lilac" data-n="30"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>30<i class="sr"> Lilac</i></span></label>
+      <label style="color:#A79BCB"><input class="sr" type="radio" name="shade" value="Lavender" data-n="31"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>31<i class="sr"> Lavender</i></span></label>
+      <label style="color:#6D62AE"><input class="sr" type="radio" name="shade" value="Iris" data-n="32"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>32<i class="sr"> Iris</i></span></label>
+      <label style="color:#33203F"><input class="sr" type="radio" name="shade" value="Aubergine" data-n="33"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>33<i class="sr"> Aubergine</i></span></label>
+      <label style="color:#1E2A4A"><input class="sr" type="radio" name="shade" value="Ink" data-n="34"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>34<i class="sr"> Ink</i></span></label>
+      <label style="color:#22386B"><input class="sr" type="radio" name="shade" value="Navy" data-n="35"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>35<i class="sr"> Navy</i></span></label>
+      <label style="color:#2450B4"><input class="sr" type="radio" name="shade" value="Cobalt" data-n="36"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>36<i class="sr"> Cobalt</i></span></label>
+      <label style="color:#6C93D6"><input class="sr" type="radio" name="shade" value="Cornflower" data-n="37"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>37<i class="sr"> Cornflower</i></span></label>
+      <label style="color:#A9CBE8"><input class="sr" type="radio" name="shade" value="Sky" data-n="38"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>38<i class="sr"> Sky</i></span></label>
+      <label style="color:#D5E4EE"><input class="sr" type="radio" name="shade" value="Ice" data-n="39"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>39<i class="sr"> Ice</i></span></label>
+      <label style="color:#4D6C8F"><input class="sr" type="radio" name="shade" value="Denim" data-n="40"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>40<i class="sr"> Denim</i></span></label>
+      <label style="color:#1F4C5C"><input class="sr" type="radio" name="shade" value="Petrol" data-n="41"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>41<i class="sr"> Petrol</i></span></label>
+      <label style="color:#1E7474"><input class="sr" type="radio" name="shade" value="Teal" data-n="42"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>42<i class="sr"> Teal</i></span></label>
+      <label style="color:#8FC0B5"><input class="sr" type="radio" name="shade" value="Sea glass" data-n="43"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>43<i class="sr"> Sea glass</i></span></label>
+      <label style="color:#BFE0CC"><input class="sr" type="radio" name="shade" value="Mint" data-n="44"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>44<i class="sr"> Mint</i></span></label>
+      <label style="color:#C3D29B"><input class="sr" type="radio" name="shade" value="Pistachio" data-n="45"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>45<i class="sr"> Pistachio</i></span></label>
+      <label style="color:#77803F"><input class="sr" type="radio" name="shade" value="Olive" data-n="46"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>46<i class="sr"> Olive</i></span></label>
+      <label style="color:#9AA88B"><input class="sr" type="radio" name="shade" value="Sage" data-n="47"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>47<i class="sr"> Sage</i></span></label>
+      <label style="color:#4C7A4A"><input class="sr" type="radio" name="shade" value="Fern" data-n="48"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>48<i class="sr"> Fern</i></span></label>
+      <label style="color:#1E4A35"><input class="sr" type="radio" name="shade" value="Bottle" data-n="49"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>49<i class="sr"> Bottle</i></span></label>
+      <label style="color:#3B4327"><input class="sr" type="radio" name="shade" value="Moss" data-n="50"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>50<i class="sr"> Moss</i></span></label>
+      <label style="color:#F2DC4E"><input class="sr" type="radio" name="shade" value="Lemon" data-n="51"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>51<i class="sr"> Lemon</i></span></label>
+      <label style="color:#C9C2B8"><input class="sr" type="radio" name="shade" value="Stone" data-n="52"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>52<i class="sr"> Stone</i></span></label>
+      <label style="color:#A3978C"><input class="sr" type="radio" name="shade" value="Mushroom" data-n="53"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>53<i class="sr"> Mushroom</i></span></label>
+      <label style="color:#7C6C63"><input class="sr" type="radio" name="shade" value="Taupe" data-n="54"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>54<i class="sr"> Taupe</i></span></label>
+      <label style="color:#BFC3C7"><input class="sr" type="radio" name="shade" value="Dove" data-n="55"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>55<i class="sr"> Dove</i></span></label>
+      <label style="color:#868C92"><input class="sr" type="radio" name="shade" value="Pewter" data-n="56"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>56<i class="sr"> Pewter</i></span></label>
+      <label style="color:#4F575F"><input class="sr" type="radio" name="shade" value="Slate" data-n="57"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>57<i class="sr"> Slate</i></span></label>
+      <label style="color:#303338"><input class="sr" type="radio" name="shade" value="Charcoal" data-n="58"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>58<i class="sr"> Charcoal</i></span></label>
+      <label style="color:#121316"><input class="sr" type="radio" name="shade" value="Black" data-n="59"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>59<i class="sr"> Black</i></span></label>
+      <label style="color:#FAFAFA"><input class="sr" type="radio" name="shade" value="White" data-n="60"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>60<i class="sr"> White</i></span></label>
+    </fieldset>
 
-  <!-- SERVICES -->
-  <section class="menu" id="menu">
-    <div class="sec-head">
-      <p class="eyebrow">The menu</p>
-      <h2 class="lines"><span><span>Short list,</span></span><span><span><em>long-lasting.</em></span></span></h2>
-      <p class="note">Sample services and prices for this demo.</p>
-    </div>
-    <ol class="svc">
-      <li class="reveal"><button class="svc-img zoomable" data-full="img/soft.jpg" aria-label="Enlarge photo: Gel manicure"><img src="img/soft.jpg" alt="" width="1100" height="1755" loading="lazy"></button><span class="svc-n">01</span><span class="svc-t">Gel manicure<small>Shape, cuticle care, one colour, gloss.</small></span><span class="svc-d">60 min</span><span class="svc-p">$48</span></li>
-      <li class="reveal"><button class="svc-img zoomable" data-full="img/nude.jpg" aria-label="Enlarge photo: Builder gel overlay"><img src="img/nude.jpg" alt="" width="1100" height="734" loading="lazy"></button><span class="svc-n">02</span><span class="svc-t">Soft builder overlay<small>Strength for thin or peeling nails.</small></span><span class="svc-d">75 min</span><span class="svc-p">$62</span></li>
-      <li class="reveal"><button class="svc-img zoomable" data-full="img/french.jpg" aria-label="Enlarge photo: Micro French"><img src="img/french.jpg" alt="" width="1100" height="1650" loading="lazy"></button><span class="svc-n">03</span><span class="svc-t">Micro French<small>A hairline tip, drawn freehand.</small></span><span class="svc-d">+15 min</span><span class="svc-p">+$10</span></li>
-      <li class="reveal"><button class="svc-img zoomable" data-full="img/pearl.jpg" aria-label="Enlarge photo: Pearl nail art"><img src="img/pearl.jpg" alt="" width="1100" height="1650" loading="lazy"></button><span class="svc-n">04</span><span class="svc-t">Quiet art<small>Pearl, shell or tiny gold dots, per nail.</small></span><span class="svc-d">+5 min</span><span class="svc-p">+$4</span></li>
-      <li class="reveal"><button class="svc-img zoomable" data-full="img/tools.jpg" aria-label="Enlarge photo: Gentle removal"><img src="img/tools.jpg" alt="" width="1100" height="731" loading="lazy"></button><span class="svc-n">05</span><span class="svc-t">Gentle removal<small>Soaked off, never pried. Free with a new set.</small></span><span class="svc-d">20 min</span><span class="svc-p">$15</span></li>
-    </ol>
-  </section>
-
-  <!-- INTERACTIVE: design your set -->
-  <section class="design" id="design">
-    <div class="sec-head">
-      <p class="eyebrow">Design your set</p>
-      <h2 class="lines"><span><span>Try it on</span></span><span><span><em>before you book.</em></span></span></h2>
-      <p class="note">Pick a shape, a colour and a finish. Times and prices are samples for this demo.</p>
-    </div>
-    <div class="ds">
-      <div class="ds-preview">
-        <svg class="hand" id="hand" viewBox="0 0 400 380" role="img" aria-label="Preview of your nail set"></svg>
-        <div class="ds-out" aria-live="polite">
-          <p class="ds-name" id="ds-name">Almond · Petal · Gloss</p>
-          <p class="ds-desc" id="ds-desc"></p>
-          <dl class="ds-facts">
-            <div><dt>Appointment</dt><dd id="ds-time">1 h 10 min</dd></div>
-            <div><dt>Sample price</dt><dd id="ds-price">$53</dd></div>
-          </dl>
-        </div>
-      </div>
-      <div class="ds-pick">
-        <fieldset>
-          <legend>1. Shape</legend>
-          <div class="opts" id="ds-shape">
-            <button type="button" class="opt" data-v="almond" aria-pressed="true"><svg viewBox="30 0 140 310" aria-hidden="true"><path d="M40 270V140C40 70 82 20 100 12C118 20 160 70 160 140V270C160 302 40 302 40 270Z"/></svg>Almond</button>
-            <button type="button" class="opt" data-v="square" aria-pressed="false"><svg viewBox="30 0 140 310" aria-hidden="true"><path d="M40 270V44Q40 30 54 30H146Q160 30 160 44V270C160 302 40 302 40 270Z"/></svg>Square</button>
-            <button type="button" class="opt" data-v="oval" aria-pressed="false"><svg viewBox="30 0 140 310" aria-hidden="true"><path d="M40 270V96C40 42 70 22 100 22C130 22 160 42 160 96V270C160 302 40 302 40 270Z"/></svg>Oval</button>
-            <button type="button" class="opt" data-v="coffin" aria-pressed="false"><svg viewBox="30 0 140 310" aria-hidden="true"><path d="M40 270V128L72 20H128L160 128V270C160 302 40 302 40 270Z"/></svg>Coffin</button>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>2. Colour</legend>
-          <div class="swatches" id="ds-colour">
-            <button type="button" class="sw" data-v="petal" aria-pressed="true" style="--c:#E7B2B8"><i></i>Petal</button>
-            <button type="button" class="sw" data-v="berry" aria-pressed="false" style="--c:#7A1F48"><i></i>Berry</button>
-            <button type="button" class="sw" data-v="latte" aria-pressed="false" style="--c:#D4AE96"><i></i>Latte</button>
-            <button type="button" class="sw" data-v="milk" aria-pressed="false" style="--c:#F4EEE8"><i></i>Milk</button>
-            <button type="button" class="sw" data-v="midnight" aria-pressed="false" style="--c:#27304A"><i></i>Midnight</button>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>3. Finish</legend>
-          <div class="opts" id="ds-finish">
-            <button type="button" class="opt" data-v="gloss" aria-pressed="true">Gloss</button>
-            <button type="button" class="opt" data-v="matte" aria-pressed="false">Matte</button>
-            <button type="button" class="opt" data-v="chrome" aria-pressed="false">Chrome</button>
-          </div>
-        </fieldset>
-        <a class="btn mag" href="#visit">Book this set</a>
+    <div class="hand">
+      <svg class="photo" viewBox="0 250 1100 344" preserveAspectRatio="xMinYMid slice" role="img" aria-label="A hand with short nails painted in the colour you picked">
+        <defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2=".55"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".3" stop-color="#fff" stop-opacity=".1"/><stop offset=".46" stop-color="#fff" stop-opacity=".9"/><stop offset=".6" stop-color="#fff" stop-opacity=".12"/><stop offset=".8" stop-color="#000" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient></defs>
+        <image href="img/nude.jpg" width="1100" height="734"/>
+        <image href="img/nails-base.png" width="1100" height="734"/>
+        <g id="paint"><path d="M509.0 360.7C507.9 354.9 510.2 350.3 512.7 346.0C515.2 341.7 519.4 337.2 524.0 334.7C528.6 332.2 535.2 330.6 540.0 331.0C544.8 331.4 548.7 333.8 552.7 337.3C556.7 340.8 560.7 347.3 564.0 352.0C567.3 356.7 570.2 361.2 572.7 365.3C575.1 369.4 578.7 373.3 578.7 376.7C578.7 380.0 576.2 382.4 572.7 385.3C569.1 388.2 562.7 391.2 557.3 394.0C552.0 396.8 545.1 402.1 540.7 402.3C536.2 402.6 534.2 398.9 530.7 395.3C527.1 391.7 522.9 386.4 519.3 380.7C515.7 374.9 510.1 366.4 509.0 360.7Z"/><path d="M462.0 484.0C460.9 477.7 463.0 473.3 465.3 469.3C467.7 465.3 471.7 462.1 476.0 460.0C480.3 457.9 486.2 456.0 491.3 456.7C496.4 457.3 501.4 460.6 506.7 464.0C511.9 467.4 518.0 472.6 522.7 477.3C527.3 482.1 531.6 488.3 534.7 492.7C537.7 497.0 540.7 499.8 541.0 503.3C541.3 506.9 539.7 510.0 536.7 514.0C533.6 518.0 528.4 523.1 522.7 527.3C516.9 531.6 507.6 539.3 502.0 539.7C496.4 540.0 494.3 534.7 489.3 529.3C484.3 523.9 476.6 514.9 472.0 507.3C467.4 499.8 463.1 490.3 462.0 484.0Z"/><path d="M368.7 499.3C367.0 493.6 368.9 488.3 370.7 484.0C372.4 479.7 375.4 475.7 379.3 473.3C383.2 470.9 389.0 469.6 394.0 469.7C399.0 469.8 404.1 471.3 409.3 474.0C414.6 476.7 420.7 481.8 425.3 486.0C430.0 490.2 434.3 495.4 437.3 499.3C440.3 503.2 442.9 505.8 443.3 509.3C443.8 512.9 442.6 516.3 440.0 520.7C437.4 525.0 432.3 531.3 428.0 535.3C423.7 539.4 418.9 545.0 414.0 545.0C409.1 545.0 404.2 539.7 398.7 535.3C393.1 530.9 385.7 524.7 380.7 518.7C375.7 512.7 370.3 505.1 368.7 499.3Z"/><path d="M242.3 522.7C240.0 518.0 242.4 514.4 244.0 511.3C245.6 508.2 248.3 505.7 252.0 504.0C255.7 502.3 261.1 500.8 266.0 501.0C270.9 501.2 276.3 503.2 281.3 505.3C286.3 507.5 291.8 510.9 296.0 514.0C300.2 517.1 304.5 521.1 306.7 524.0C308.8 526.9 309.4 528.1 309.0 531.3C308.6 534.6 307.2 539.0 304.0 543.3C300.8 547.7 294.7 555.8 290.0 557.3C285.3 558.9 281.3 555.7 276.0 552.7C270.7 549.7 263.6 544.3 258.0 539.3C252.4 534.3 244.7 527.3 242.3 522.7Z"/></g>
+        <g id="metal-coat"><path d="M509.0 360.7C507.9 354.9 510.2 350.3 512.7 346.0C515.2 341.7 519.4 337.2 524.0 334.7C528.6 332.2 535.2 330.6 540.0 331.0C544.8 331.4 548.7 333.8 552.7 337.3C556.7 340.8 560.7 347.3 564.0 352.0C567.3 356.7 570.2 361.2 572.7 365.3C575.1 369.4 578.7 373.3 578.7 376.7C578.7 380.0 576.2 382.4 572.7 385.3C569.1 388.2 562.7 391.2 557.3 394.0C552.0 396.8 545.1 402.1 540.7 402.3C536.2 402.6 534.2 398.9 530.7 395.3C527.1 391.7 522.9 386.4 519.3 380.7C515.7 374.9 510.1 366.4 509.0 360.7Z"/><path d="M462.0 484.0C460.9 477.7 463.0 473.3 465.3 469.3C467.7 465.3 471.7 462.1 476.0 460.0C480.3 457.9 486.2 456.0 491.3 456.7C496.4 457.3 501.4 460.6 506.7 464.0C511.9 467.4 518.0 472.6 522.7 477.3C527.3 482.1 531.6 488.3 534.7 492.7C537.7 497.0 540.7 499.8 541.0 503.3C541.3 506.9 539.7 510.0 536.7 514.0C533.6 518.0 528.4 523.1 522.7 527.3C516.9 531.6 507.6 539.3 502.0 539.7C496.4 540.0 494.3 534.7 489.3 529.3C484.3 523.9 476.6 514.9 472.0 507.3C467.4 499.8 463.1 490.3 462.0 484.0Z"/><path d="M368.7 499.3C367.0 493.6 368.9 488.3 370.7 484.0C372.4 479.7 375.4 475.7 379.3 473.3C383.2 470.9 389.0 469.6 394.0 469.7C399.0 469.8 404.1 471.3 409.3 474.0C414.6 476.7 420.7 481.8 425.3 486.0C430.0 490.2 434.3 495.4 437.3 499.3C440.3 503.2 442.9 505.8 443.3 509.3C443.8 512.9 442.6 516.3 440.0 520.7C437.4 525.0 432.3 531.3 428.0 535.3C423.7 539.4 418.9 545.0 414.0 545.0C409.1 545.0 404.2 539.7 398.7 535.3C393.1 530.9 385.7 524.7 380.7 518.7C375.7 512.7 370.3 505.1 368.7 499.3Z"/><path d="M242.3 522.7C240.0 518.0 242.4 514.4 244.0 511.3C245.6 508.2 248.3 505.7 252.0 504.0C255.7 502.3 261.1 500.8 266.0 501.0C270.9 501.2 276.3 503.2 281.3 505.3C286.3 507.5 291.8 510.9 296.0 514.0C300.2 517.1 304.5 521.1 306.7 524.0C308.8 526.9 309.4 528.1 309.0 531.3C308.6 534.6 307.2 539.0 304.0 543.3C300.8 547.7 294.7 555.8 290.0 557.3C285.3 558.9 281.3 555.7 276.0 552.7C270.7 549.7 263.6 544.3 258.0 539.3C252.4 534.3 244.7 527.3 242.3 522.7Z"/></g>
+        <image id="shine" href="img/nails-shine.png" width="1100" height="734"/>
+      </svg>
+      <div class="pick">
+        <p class="shade" id="shade"></p>
+        <fieldset class="opts"><legend>Shape</legend><label><input class="sr" type="radio" name="shape" value="almond">Almond</label><label><input class="sr" type="radio" name="shape" value="square">Square</label><label><input class="sr" type="radio" name="shape" value="oval" checked>Oval</label><label><input class="sr" type="radio" name="shape" value="coffin">Coffin</label></fieldset>
+        <fieldset class="opts"><legend>Finish</legend><label><input class="sr" type="radio" name="finish" value="gloss" checked>Gloss</label><label><input class="sr" type="radio" name="finish" value="matte">Matte</label><label><input class="sr" type="radio" name="finish" value="chrome">Chrome</label></fieldset>
+        <p class="sum" id="sum" aria-live="polite"></p>
+        <p class="note">The photo shows short nails. Your shape is on the tips in the chart.</p>
       </div>
     </div>
-  </section>
+  </form>
 
-  <!-- CARE NOTES -->
-  <section class="care">
-    <figure class="care-img reveal"><button class="zoomable" data-full="img/tools.jpg" aria-label="Enlarge photo: clean manicure tools on a towel"><img src="img/tools.jpg" alt="" width="1100" height="731" loading="lazy"></button></figure>
-    <div class="care-copy">
-      <p class="eyebrow">Studio notes</p>
-      <h2 class="lines"><span><span>Healthy nails</span></span><span><span>first, <em>pretty</em> second.</span></span></h2>
-      <ul class="care-list">
-        <li class="reveal"><b>Fresh tools</b>Metal tools are cleaned and sealed in a new pouch for every client.</li>
-        <li class="reveal"><b>No e-file on cuticles</b>Cuticles are pushed back and tidied by hand, never ground down.</li>
-        <li class="reveal"><b>Honest advice</b>If your nails need a break, we’ll say so and book a treatment instead.</li>
-      </ul>
+  <section id="prices" class="prices">
+    <h2>Prices</h2>
+    <table>
+      <tbody>
+        <tr><th scope="row"><b>Gel manicure</b> <span>Shape, cuticles, one colour from the chart, gloss top coat</span></th><td>1 h</td><td>$48</td></tr>
+        <tr><th scope="row"><b>Builder gel on your own nails</b> <span>A thicker layer for nails that split or bend</span></th><td>1 h 15 min</td><td>$62</td></tr>
+        <tr><th scope="row"><b>Builder gel with added length</b> <span>Built on a paper form, no glued tips</span></th><td>2 h</td><td>$88</td></tr>
+        <tr><th scope="row"><b>Builder gel refill</b> <span>After three to four weeks, same colour or a new one</span></th><td>1 h 15 min</td><td>$55</td></tr>
+        <tr><th scope="row"><b>Gel on toes</b> <span>With the same colours</span></th><td>1 h</td><td>$55</td></tr>
+        <tr><th scope="row"><b>File and clear coat</b> <span>No gel, dry in ten minutes</span></th><td>35 min</td><td>$28</td></tr>
+        <tr><th scope="row"><b>Taking gel off</b> <span>Soaked and lifted, free if you are having a new set</span></th><td>20 min</td><td>$15</td></tr>
+        <tr><th scope="row"><b>One broken nail</b> <span>If we did the set in the last two weeks it is free</span></th><td>10 min</td><td>$6</td></tr>
+      </tbody>
+    </table>
+    <div>
+      <h3>Added to any set</h3>
+      <table>
+        <tbody>
+          <tr><th scope="row">Almond shape</th><td>10 min</td><td>$5</td></tr>
+          <tr><th scope="row">Coffin shape</th><td>20 min</td><td>$12</td></tr>
+          <tr><th scope="row">Matte top coat</th><td>5 min</td><td>$4</td></tr>
+          <tr><th scope="row">Chrome powder</th><td>15 min</td><td>$10</td></tr>
+          <tr><th scope="row">French tips</th><td>15 min</td><td>$10</td></tr>
+          <tr><th scope="row">Painted or pearl detail</th><td>5 min a nail</td><td>$4 a nail</td></tr>
+        </tbody>
+      </table>
+      <p>Sample prices and times for this demo. Square and oval cost nothing extra.</p>
     </div>
   </section>
 
-  <section class="reviews">
-    <p class="eyebrow">Reviews</p>
-    <div class="review-slot reveal">
-      <p>Your real Google reviews can appear here.</p>
-      <small>This demo shows no reviews, because the studio isn’t real.</small>
+  <section id="sets" class="sets">
+    <h2>Sets people ask for</h2>
+    <div class="wall">
+      <figure class="g-mauve"><img src="img/mauve.jpg" alt="Mauve gel nails on a white knitted jumper, one white and one silver glitter" width="1100" height="1101" loading="lazy"><figcaption>Glitter on one nail, $52, 1 h 5 min</figcaption></figure>
+      <figure class="g-tortoise"><img src="img/tortoise.jpg" alt="Glossy black and tortoiseshell nails against a grey background" width="1100" height="1650" loading="lazy"><figcaption>Two tortoiseshell nails on black, $56, 1 h 10 min</figcaption></figure>
+      <figure class="g-french"><img src="img/french.jpg" alt="Natural nails with narrow white French tips, holding a daisy" width="1100" height="1650" loading="lazy"><figcaption>French tips, $58, 1 h 15 min</figcaption></figure>
+      <figure class="g-chrome"><img src="img/chrome.jpg" alt="Almond nails with a pink chrome finish in front of orange flowers" width="1100" height="1650" loading="lazy"><figcaption>Chrome on almond, $63, 1 h 25 min</figcaption></figure>
+      <figure class="g-pearl"><img src="img/pearl.jpg" alt="Pink nails with raised pearl shell pattern and small gold beads" width="1100" height="1650" loading="lazy"><figcaption>Shell pattern and gold beads, three nails, $60, 1 h 15 min</figcaption></figure>
     </div>
   </section>
 
-  <section class="visit" id="visit">
-    <div class="sec-head">
-      <p class="eyebrow">Visit</p>
-      <h2 class="lines"><span><span>Come in, sit down,</span></span><span><span><em>hands on the cushion.</em></span></span></h2>
+  <section id="before" class="before">
+    <h2>Before you come</h2>
+    <div>
+      <p>Come with bare nails if you can. If you still have gel on from somewhere else, tell us when you book, because taking it off needs another 20 minutes and we would rather not rush it.</p>
+      <p>Not sure between gel and builder gel? If your nails are already strong, gel is enough and it costs less. If they peel or snap before they get past your fingertip, have builder gel, and expect to come back for a refill every three to four weeks.</p>
+      <p><strong>Tell us if gel has ever made your skin itch or blister.</strong> Some people become allergic to it, and it doesn’t go away. We will do a file and clear coat for you, but we won’t put gel on you again.</p>
+      <p>Please don’t peel it off at home. The top layer of your nail comes away with it and takes months to grow back.</p>
     </div>
-    <div class="visit-grid">
-      <dl class="hours reveal">
-        <div><dt>Tue – Fri</dt><dd>11:00 – 20:00</dd></div>
-        <div><dt>Saturday</dt><dd>10:00 – 18:00</dd></div>
-        <div><dt>Sun – Mon</dt><dd>Closed</dd></div>
-      </dl>
-      <div class="address reveal">
-        <p class="addr">Studio 2, 18 Sample Row<br>Petal Lane <span class="tag">concept address</span></p>
-        <p>Appointments only. Please come with bare nails, or book a gentle removal with your set.</p>
-        <a class="btn mag" href="#design">Design your set</a>
-      </div>
-    </div>
+    <img src="img/tools.jpg" alt="Nail scissors, wooden sticks, a file and a small bottle on a grey towel" width="1100" height="731" loading="lazy">
+  </section>
+
+  <section id="hours" class="hours">
+    <h2>Opening hours</h2>
+    <table>
+      <tr><th scope="row">Tuesday to Friday</th><td>11:00 to 20:00</td></tr>
+      <tr><th scope="row">Saturday</th><td>10:00 to 18:00</td></tr>
+      <tr><th scope="row">Sunday, Monday</th><td>closed</td></tr>
+    </table>
+    <p>Studio 2, 18 Sample Row, Petal Lane (made-up address). Appointments only, there are four chairs. The last full set starts two hours before closing.</p>
   </section>
 </main>
 
-<footer class="foot">
-  <p class="foot-brand">Petal <em>&amp;</em> Polish</p>
-  <p><strong>Concept demo — not a real business.</strong> Name, address, hours, services and prices are sample content.</p>
-  <p>Photos from <a href="https://unsplash.com">Unsplash</a> (see CREDITS.txt). Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
+<footer>
+  <p><strong>Petal &amp; Polish is a concept demo, not a real business.</strong> The name, address, hours, services and prices are sample content. Photos are from <a href="https://unsplash.com">Unsplash</a>, credited in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
 </footer>
-
-<dialog class="lightbox" id="lightbox" aria-label="Enlarged photo">
-  <img alt="" id="lb-img">
-  <button class="lb-close" type="button" aria-label="Close">×</button>
-</dialog>
-
-<script src="lenis.min.js" defer></script>
-<script src="smooth.js" defer></script>
-<script src="nails.js" defer></script>
-<script src="motion.js" defer></script>
-<script src="designer.js" defer></script>
-<script src="perf.js" defer></script>
+<script src="chart.js?v=2"></script>
 </body>
 </html>

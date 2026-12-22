@@ -1,4 +1,4 @@
-Petal & Polish — concept demo (fictional business)
+Petal & Polish, concept demo (fictional business)
 
 Photos: Unsplash License (free for commercial use, no attribution required; credited anyway)
 https://unsplash.com/license
@@ -14,6 +14,8 @@ french.jpg   / @anna_meshkov  / https://unsplash.com/photos/3AQ_VHXfjEg
 pearl.jpg    / @julia_2501    / https://unsplash.com/photos/mciNDxIq4J0
 tools.jpg    / @pixelesse     / https://unsplash.com/photos/vZrRwTOrIL0
 
-Fonts: Bodoni Moda, DM Sans (SIL Open Font License, via Google Fonts)
-Scripts: Lenis 1.3.32 (MIT)
-Nail and hand drawings: hand-written SVG for this demo.
+nails-base.png and nails-shine.png are the nail shading and highlights taken out of nude.jpg, so the page can recolour the nails.
+hero.jpg and soft.jpg are not used on the page.
+
+Fonts: Jost (SIL Open Font License, via Google Fonts)
+Nail tip drawings: hand-written SVG for this demo.
