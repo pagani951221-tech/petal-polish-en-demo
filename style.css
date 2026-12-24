@@ -84,7 +84,7 @@ footer p{max-width:62em}footer strong{color:var(--ink);font-weight:500}
   .bar button{min-height:44px;padding:0 .8em;font-size:17px}#say{font-size:17px;min-width:5.3em}
   .bar #wipe{padding:0}
 }
-@media (max-aspect-ratio:95/100) and (max-height:700px){.c0 p{display:none}}
+@media (max-aspect-ratio:95/100) and (max-height:769px){.c0 p{display:none}}
 @media (max-width:900px){.cost,.two{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:420px){.demo{font-size:14px;white-space:normal;line-height:1.05;width:4.2em;margin-right:auto}.name{font-size:19px}.top{gap:10px}.top nav{gap:12px}.opts label{min-width:72px;padding:10px 9px}}
 @media (max-width:345px){.top{gap:8px}.name{font-size:17px}.top nav{gap:5px;font-size:16px}.top .demo{white-space:normal}.bar{gap:0 9px}.bar button,#say{font-size:16px}.bar button{padding:0 .5em}#say{min-width:0}}
