@@ -1,9 +1,12 @@
 Petal & Polish, concept demo (fictional business)
 
-Photos: Unsplash License (free for commercial use, no attribution required; credited anyway)
-https://unsplash.com/license
-Downloaded 2026-12-21. All are free (non-Unsplash+) photos. No AI-generated images.
+Everything you see on the page is drawn by its own 3D scene: the bottle, the brush, the gel, the sample wheel, the nail on its stand, the file, the sponge and the lamp. The still pictures in img/ named hero-, paint-, stop- and band- are taken from that scene. No photos and no AI-generated images.
 
+3D library: three.js 0.187 (MIT License), https://threejs.org
+Font: Jost (SIL Open Font License, via Google Fonts)
+
+Files from an earlier version, kept here but not used by the page now
+Photos under the Unsplash License, https://unsplash.com/license
 hero.jpg     / @jojobean24    / https://unsplash.com/photos/hvqHtZqNMeI
 chrome.jpg   / @___atmos      / https://unsplash.com/photos/OIEU0eopPT4
 mauve.jpg    / @newleonin     / https://unsplash.com/photos/Y14F-1vzVds
@@ -13,10 +16,4 @@ nude.jpg     / @eliiesh       / https://unsplash.com/photos/DtoWpHt2_d8
 french.jpg   / @anna_meshkov  / https://unsplash.com/photos/3AQ_VHXfjEg
 pearl.jpg    / @julia_2501    / https://unsplash.com/photos/mciNDxIq4J0
 tools.jpg    / @pixelesse     / https://unsplash.com/photos/vZrRwTOrIL0
-
-nails-base.png and nails-shine.png are the nail shading and highlights taken out of nude.jpg, so the page can recolour the nails.
-hand.jpg is soft.jpg cropped for phones. hand-shade, hand-shine and hand-chrome.webp are the light and dark of its nails, made from the same photo, so the colour can change there too.
-hero.jpg is shown on phones only. hand-base.webp is not used on the page.
-
-Fonts: Jost (SIL Open Font License, via Google Fonts)
-Nail tip drawings: hand-written SVG for this demo.
+nails-base.png, nails-shine.png, hand.jpg and hand-base, hand-shade, hand-shine, hand-chrome.webp were made from nude.jpg and soft.jpg.

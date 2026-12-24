@@ -1,189 +1,142 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no3d">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Petal &amp; Polish, gel and builder gel nails (fictional demo)</title>
 <meta name="description" content="Demo website for a fictional nail salon: a chart of 60 gel colours you can try on a hand, a full price list with times, and opening hours. Not a real business.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F1F3F6">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hand.jpg" media="(max-width:600px)">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=3">
+<meta name="theme-color" content="#E5E8ED">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&document.createElement('canvas').getContext('webgl2'))document.documentElement.classList.remove('no3d')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>setTimeout(()=>{const f=document.getElementById('gf');if(f&&!f.sheet){const n=f.cloneNode();n.media='print';n.onload=()=>n.media='all';f.replaceWith(n)}},1200)</script><link id="gf" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=8r7">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="tip" viewBox="30 4 140 296"><path id="tip-path" fill="currentColor" stroke="#1B1F24" stroke-opacity=".28" stroke-width="3"/><g id="tip-shine"></g></symbol>
-</svg>
-<a class="skip" href="#prices">Skip to prices</a>
-<header>
-  <p class="brand">Petal &amp; Polish</p><p class="demo">Fictional demo</p>
-  <nav aria-label="Main"><a href="#prices">Prices</a><a href="#sets">Sets</a><a href="#before">Before you come</a><a href="#hours">Hours</a></nav>
-</header>
-
+<header class="top"><a class="name" href="#top">Petal &amp; Polish</a><span class="demo">Fictional demo</span><nav aria-label="Page"><a href="#prices">Prices</a><a href="#hours">Hours</a></nav></header>
 <main>
-  <h1>Gel and builder gel nails</h1>
+<section class="show" id="top" aria-label="How a set is made">
+<div class="pin">
+<picture class="still"><source media="(max-aspect-ratio:95/100)" srcset="img/hero-m.webp"><img src="img/hero-d.webp" alt="" width="1600" height="1000"></picture>
+<canvas id="gel" role="img" aria-label="An open bottle of gel polish, its brush, a wet stroke of colour and a wheel of sample nails. Drag to paint, tap a sample to change the shade."></canvas>
+<ol class="caps">
+<li class="c0 on"><h1 class="print">Gel and builder gel nails</h1><p>Pick a shade, then pull the brush across.</p>
+<div class="bar"><output id="say">22 Post box</output><button type="button" id="paint">Paint a stroke</button><button type="button" id="wipe">Wipe clean</button></div></li>
+<li class="c1" style="--im:url(img/stop-1.webp)"><h2>Shape</h2><p>The free edge is filed first. Almond adds 10 minutes and $5, coffin 20 minutes and $12.</p></li>
+<li class="c2" style="--im:url(img/stop-2.webp)"><h2>Base coat</h2><p>A thin clear layer on bare nail. Taking old gel off first needs another 20 minutes and costs $15.</p></li>
+<li class="c3" style="--im:url(img/stop-3.webp)"><h2>Builder gel</h2><p>A thicker layer for nails that split or bend. It settles highest over the middle, where a nail breaks. 1 hour 15 minutes, $62.</p></li>
+<li class="c4" style="--im:url(img/stop-4.webp)"><h2>Colour</h2><p>Two thin coats of the shade you picked. A gel manicure takes 1 hour and costs $48.</p></li>
+<li class="c5" style="--im:url(img/stop-5.webp)"><h2>Chrome</h2><p>Powder is rubbed over the colour with a small sponge. It adds 15 minutes and $10.</p></li>
+<li class="c6" style="--im:url(img/stop-6.webp)"><h2>Under the lamp</h2><p>The light sets each layer before the next one goes on. Come back for a refill after three to four weeks.</p></li>
+</ol>
+<fieldset class="shades"><legend>Our 60 shades</legend>
+<label style="--c:#F5EFE9" class="cream"><input type="radio" name="shade" value="Milk" data-n="1" data-c="#F5EFE9" data-f="cream"><span>1 Milk</span></label>
+<label style="--c:#EADBCB" class="cream"><input type="radio" name="shade" value="Oat" data-n="2" data-c="#EADBCB" data-f="cream"><span>2 Oat</span></label>
+<label style="--c:#F0D9D0" class="shimmer"><input type="radio" name="shade" value="Shell" data-n="3" data-c="#F0D9D0" data-f="shimmer"><span>3 Shell</span></label>
+<label style="--c:#F1CFCB" class="jelly"><input type="radio" name="shade" value="Ballet" data-n="4" data-c="#F1CFCB" data-f="jelly"><span>4 Ballet</span></label>
+<label style="--c:#E9BDB9" class="cream"><input type="radio" name="shade" value="Blush" data-n="5" data-c="#E9BDB9" data-f="cream"><span>5 Blush</span></label>
+<label style="--c:#DDA3A5" class="jelly"><input type="radio" name="shade" value="Rosewater" data-n="6" data-c="#DDA3A5" data-f="jelly"><span>6 Rosewater</span></label>
+<label style="--c:#E08FA0" class="cream"><input type="radio" name="shade" value="Peony" data-n="7" data-c="#E08FA0" data-f="cream"><span>7 Peony</span></label>
+<label style="--c:#EC7FA6" class="cream"><input type="radio" name="shade" value="Bubblegum" data-n="8" data-c="#EC7FA6" data-f="cream"><span>8 Bubblegum</span></label>
+<label style="--c:#D43D7F" class="jelly"><input type="radio" name="shade" value="Fuchsia" data-n="9" data-c="#D43D7F" data-f="jelly"><span>9 Fuchsia</span></label>
+<label style="--c:#B8245A" class="cream"><input type="radio" name="shade" value="Raspberry" data-n="10" data-c="#B8245A" data-f="cream"><span>10 Raspberry</span></label>
+<label style="--c:#F3BE95" class="cream"><input type="radio" name="shade" value="Apricot" data-n="11" data-c="#F3BE95" data-f="cream"><span>11 Apricot</span></label>
+<label style="--c:#F2A183" class="jelly"><input type="radio" name="shade" value="Peach" data-n="12" data-c="#F2A183" data-f="jelly"><span>12 Peach</span></label>
+<label style="--c:#EC6F5B" class="cream"><input type="radio" name="shade" value="Coral" data-n="13" data-c="#EC6F5B" data-f="cream"><span>13 Coral</span></label>
+<label style="--c:#EE7B3A" class="cream"><input type="radio" name="shade" value="Papaya" data-n="14" data-c="#EE7B3A" data-f="cream"><span>14 Papaya</span></label>
+<label style="--c:#F0A52E" class="cream"><input type="radio" name="shade" value="Marigold" data-n="15" data-c="#F0A52E" data-f="cream"><span>15 Marigold</span></label>
+<label style="--c:#F5DD90" class="cream"><input type="radio" name="shade" value="Butter" data-n="16" data-c="#F5DD90" data-f="cream"><span>16 Butter</span></label>
+<label style="--c:#D3AE92" class="cream"><input type="radio" name="shade" value="Latte" data-n="17" data-c="#D3AE92" data-f="cream"><span>17 Latte</span></label>
+<label style="--c:#B98259" class="jelly"><input type="radio" name="shade" value="Caramel" data-n="18" data-c="#B98259" data-f="jelly"><span>18 Caramel</span></label>
+<label style="--c:#93593A" class="chrome"><input type="radio" name="shade" value="Toffee" data-n="19" data-c="#93593A" data-f="chrome"><span>19 Toffee</span></label>
+<label style="--c:#5E382B" class="cream"><input type="radio" name="shade" value="Cocoa" data-n="20" data-c="#5E382B" data-f="cream"><span>20 Cocoa</span></label>
+<label style="--c:#DB2B27" class="cream"><input type="radio" name="shade" value="Poppy" data-n="21" data-c="#DB2B27" data-f="cream"><span>21 Poppy</span></label>
+<label style="--c:#C0141F" class="cream"><input type="radio" name="shade" value="Post box" data-n="22" data-c="#C0141F" data-f="cream" checked><span>22 Post box</span></label>
+<label style="--c:#9E1027" class="jelly"><input type="radio" name="shade" value="Cherry" data-n="23" data-c="#9E1027" data-f="jelly"><span>23 Cherry</span></label>
+<label style="--c:#7B1226" class="shimmer"><input type="radio" name="shade" value="Garnet" data-n="24" data-c="#7B1226" data-f="shimmer"><span>24 Garnet</span></label>
+<label style="--c:#571322" class="cream"><input type="radio" name="shade" value="Burgundy" data-n="25" data-c="#571322" data-f="cream"><span>25 Burgundy</span></label>
+<label style="--c:#4A1B37" class="jelly"><input type="radio" name="shade" value="Damson" data-n="26" data-c="#4A1B37" data-f="jelly"><span>26 Damson</span></label>
+<label style="--c:#6C2A58" class="shimmer"><input type="radio" name="shade" value="Plum" data-n="27" data-c="#6C2A58" data-f="shimmer"><span>27 Plum</span></label>
+<label style="--c:#8B3E6F" class="cream"><input type="radio" name="shade" value="Mulberry" data-n="28" data-c="#8B3E6F" data-f="cream"><span>28 Mulberry</span></label>
+<label style="--c:#B071A8" class="matt"><input type="radio" name="shade" value="Orchid" data-n="29" data-c="#B071A8" data-f="matt"><span>29 Orchid</span></label>
+<label style="--c:#CDB4DB" class="cream"><input type="radio" name="shade" value="Lilac" data-n="30" data-c="#CDB4DB" data-f="cream"><span>30 Lilac</span></label>
+<label style="--c:#A79BCB" class="matt"><input type="radio" name="shade" value="Lavender" data-n="31" data-c="#A79BCB" data-f="matt"><span>31 Lavender</span></label>
+<label style="--c:#6D62AE" class="shimmer"><input type="radio" name="shade" value="Iris" data-n="32" data-c="#6D62AE" data-f="shimmer"><span>32 Iris</span></label>
+<label style="--c:#33203F" class="cream"><input type="radio" name="shade" value="Aubergine" data-n="33" data-c="#33203F" data-f="cream"><span>33 Aubergine</span></label>
+<label style="--c:#1E2A4A" class="jelly"><input type="radio" name="shade" value="Ink" data-n="34" data-c="#1E2A4A" data-f="jelly"><span>34 Ink</span></label>
+<label style="--c:#22386B" class="cream"><input type="radio" name="shade" value="Navy" data-n="35" data-c="#22386B" data-f="cream"><span>35 Navy</span></label>
+<label style="--c:#2450B4" class="shimmer"><input type="radio" name="shade" value="Cobalt" data-n="36" data-c="#2450B4" data-f="shimmer"><span>36 Cobalt</span></label>
+<label style="--c:#6C93D6" class="cream"><input type="radio" name="shade" value="Cornflower" data-n="37" data-c="#6C93D6" data-f="cream"><span>37 Cornflower</span></label>
+<label style="--c:#A9CBE8" class="cream"><input type="radio" name="shade" value="Sky" data-n="38" data-c="#A9CBE8" data-f="cream"><span>38 Sky</span></label>
+<label style="--c:#D5E4EE" class="chrome"><input type="radio" name="shade" value="Ice" data-n="39" data-c="#D5E4EE" data-f="chrome"><span>39 Ice</span></label>
+<label style="--c:#4D6C8F" class="matt"><input type="radio" name="shade" value="Denim" data-n="40" data-c="#4D6C8F" data-f="matt"><span>40 Denim</span></label>
+<label style="--c:#1F4C5C" class="shimmer"><input type="radio" name="shade" value="Petrol" data-n="41" data-c="#1F4C5C" data-f="shimmer"><span>41 Petrol</span></label>
+<label style="--c:#1E7474" class="jelly"><input type="radio" name="shade" value="Teal" data-n="42" data-c="#1E7474" data-f="jelly"><span>42 Teal</span></label>
+<label style="--c:#8FC0B5" class="jelly"><input type="radio" name="shade" value="Sea glass" data-n="43" data-c="#8FC0B5" data-f="jelly"><span>43 Sea glass</span></label>
+<label style="--c:#BFE0CC" class="cream"><input type="radio" name="shade" value="Mint" data-n="44" data-c="#BFE0CC" data-f="cream"><span>44 Mint</span></label>
+<label style="--c:#C3D29B" class="cream"><input type="radio" name="shade" value="Pistachio" data-n="45" data-c="#C3D29B" data-f="cream"><span>45 Pistachio</span></label>
+<label style="--c:#77803F" class="matt"><input type="radio" name="shade" value="Olive" data-n="46" data-c="#77803F" data-f="matt"><span>46 Olive</span></label>
+<label style="--c:#9AA88B" class="matt"><input type="radio" name="shade" value="Sage" data-n="47" data-c="#9AA88B" data-f="matt"><span>47 Sage</span></label>
+<label style="--c:#4C7A4A" class="cream"><input type="radio" name="shade" value="Fern" data-n="48" data-c="#4C7A4A" data-f="cream"><span>48 Fern</span></label>
+<label style="--c:#1E4A35" class="jelly"><input type="radio" name="shade" value="Bottle" data-n="49" data-c="#1E4A35" data-f="jelly"><span>49 Bottle</span></label>
+<label style="--c:#3B4327" class="matt"><input type="radio" name="shade" value="Moss" data-n="50" data-c="#3B4327" data-f="matt"><span>50 Moss</span></label>
+<label style="--c:#F2DC4E" class="cream"><input type="radio" name="shade" value="Lemon" data-n="51" data-c="#F2DC4E" data-f="cream"><span>51 Lemon</span></label>
+<label style="--c:#C9C2B8" class="matt"><input type="radio" name="shade" value="Stone" data-n="52" data-c="#C9C2B8" data-f="matt"><span>52 Stone</span></label>
+<label style="--c:#A3978C" class="cream"><input type="radio" name="shade" value="Mushroom" data-n="53" data-c="#A3978C" data-f="cream"><span>53 Mushroom</span></label>
+<label style="--c:#7C6C63" class="matt"><input type="radio" name="shade" value="Taupe" data-n="54" data-c="#7C6C63" data-f="matt"><span>54 Taupe</span></label>
+<label style="--c:#BFC3C7" class="chrome"><input type="radio" name="shade" value="Dove" data-n="55" data-c="#BFC3C7" data-f="chrome"><span>55 Dove</span></label>
+<label style="--c:#868C92" class="chrome"><input type="radio" name="shade" value="Pewter" data-n="56" data-c="#868C92" data-f="chrome"><span>56 Pewter</span></label>
+<label style="--c:#4F575F" class="matt"><input type="radio" name="shade" value="Slate" data-n="57" data-c="#4F575F" data-f="matt"><span>57 Slate</span></label>
+<label style="--c:#303338" class="shimmer"><input type="radio" name="shade" value="Charcoal" data-n="58" data-c="#303338" data-f="shimmer"><span>58 Charcoal</span></label>
+<label style="--c:#121316" class="cream"><input type="radio" name="shade" value="Black" data-n="59" data-c="#121316" data-f="cream"><span>59 Black</span></label>
+<label style="--c:#FAFAFA" class="cream"><input type="radio" name="shade" value="White" data-n="60" data-c="#FAFAFA" data-f="cream"><span>60 White</span></label>
+</fieldset>
+</div>
+</section>
 
-  <form class="chart" id="chart" aria-label="Colour chart">
-    <fieldset class="tips">
-      <legend class="sr">Colour, 60 to choose from</legend>
-      <label style="color:#F5EFE9"><input class="sr" type="radio" name="shade" value="Milk" data-n="1"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>1<i class="sr"> Milk</i></span></label>
-      <label style="color:#EADBCB"><input class="sr" type="radio" name="shade" value="Oat" data-n="2"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>2<i class="sr"> Oat</i></span></label>
-      <label style="color:#F0D9D0"><input class="sr" type="radio" name="shade" value="Shell" data-n="3"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>3<i class="sr"> Shell</i></span></label>
-      <label style="color:#F1CFCB"><input class="sr" type="radio" name="shade" value="Ballet" data-n="4"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>4<i class="sr"> Ballet</i></span></label>
-      <label style="color:#E9BDB9"><input class="sr" type="radio" name="shade" value="Blush" data-n="5"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>5<i class="sr"> Blush</i></span></label>
-      <label style="color:#DDA3A5"><input class="sr" type="radio" name="shade" value="Rosewater" data-n="6"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>6<i class="sr"> Rosewater</i></span></label>
-      <label style="color:#E08FA0"><input class="sr" type="radio" name="shade" value="Peony" data-n="7"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>7<i class="sr"> Peony</i></span></label>
-      <label style="color:#EC7FA6"><input class="sr" type="radio" name="shade" value="Bubblegum" data-n="8"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>8<i class="sr"> Bubblegum</i></span></label>
-      <label style="color:#D43D7F"><input class="sr" type="radio" name="shade" value="Fuchsia" data-n="9"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>9<i class="sr"> Fuchsia</i></span></label>
-      <label style="color:#B8245A"><input class="sr" type="radio" name="shade" value="Raspberry" data-n="10"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>10<i class="sr"> Raspberry</i></span></label>
-      <label style="color:#F3BE95"><input class="sr" type="radio" name="shade" value="Apricot" data-n="11"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>11<i class="sr"> Apricot</i></span></label>
-      <label style="color:#F2A183"><input class="sr" type="radio" name="shade" value="Peach" data-n="12"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>12<i class="sr"> Peach</i></span></label>
-      <label style="color:#EC6F5B"><input class="sr" type="radio" name="shade" value="Coral" data-n="13"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>13<i class="sr"> Coral</i></span></label>
-      <label style="color:#EE7B3A"><input class="sr" type="radio" name="shade" value="Papaya" data-n="14"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>14<i class="sr"> Papaya</i></span></label>
-      <label style="color:#F0A52E"><input class="sr" type="radio" name="shade" value="Marigold" data-n="15"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>15<i class="sr"> Marigold</i></span></label>
-      <label style="color:#F5DD90"><input class="sr" type="radio" name="shade" value="Butter" data-n="16"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>16<i class="sr"> Butter</i></span></label>
-      <label style="color:#D3AE92"><input class="sr" type="radio" name="shade" value="Latte" data-n="17"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>17<i class="sr"> Latte</i></span></label>
-      <label style="color:#B98259"><input class="sr" type="radio" name="shade" value="Caramel" data-n="18"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>18<i class="sr"> Caramel</i></span></label>
-      <label style="color:#93593A"><input class="sr" type="radio" name="shade" value="Toffee" data-n="19"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>19<i class="sr"> Toffee</i></span></label>
-      <label style="color:#5E382B"><input class="sr" type="radio" name="shade" value="Cocoa" data-n="20"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>20<i class="sr"> Cocoa</i></span></label>
-      <label style="color:#DB2B27"><input class="sr" type="radio" name="shade" value="Poppy" data-n="21"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>21<i class="sr"> Poppy</i></span></label>
-      <label style="color:#C0141F"><input class="sr" type="radio" name="shade" value="Post box" data-n="22" checked><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>22<i class="sr"> Post box</i></span></label>
-      <label style="color:#9E1027"><input class="sr" type="radio" name="shade" value="Cherry" data-n="23"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>23<i class="sr"> Cherry</i></span></label>
-      <label style="color:#7B1226"><input class="sr" type="radio" name="shade" value="Garnet" data-n="24"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>24<i class="sr"> Garnet</i></span></label>
-      <label style="color:#571322"><input class="sr" type="radio" name="shade" value="Burgundy" data-n="25"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>25<i class="sr"> Burgundy</i></span></label>
-      <label style="color:#4A1B37"><input class="sr" type="radio" name="shade" value="Damson" data-n="26"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>26<i class="sr"> Damson</i></span></label>
-      <label style="color:#6C2A58"><input class="sr" type="radio" name="shade" value="Plum" data-n="27"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>27<i class="sr"> Plum</i></span></label>
-      <label style="color:#8B3E6F"><input class="sr" type="radio" name="shade" value="Mulberry" data-n="28"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>28<i class="sr"> Mulberry</i></span></label>
-      <label style="color:#B071A8"><input class="sr" type="radio" name="shade" value="Orchid" data-n="29"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>29<i class="sr"> Orchid</i></span></label>
-      <label style="color:#CDB4DB"><input class="sr" type="radio" name="shade" value="Lilac" data-n="30"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>30<i class="sr"> Lilac</i></span></label>
-      <label style="color:#A79BCB"><input class="sr" type="radio" name="shade" value="Lavender" data-n="31"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>31<i class="sr"> Lavender</i></span></label>
-      <label style="color:#6D62AE"><input class="sr" type="radio" name="shade" value="Iris" data-n="32"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>32<i class="sr"> Iris</i></span></label>
-      <label style="color:#33203F"><input class="sr" type="radio" name="shade" value="Aubergine" data-n="33"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>33<i class="sr"> Aubergine</i></span></label>
-      <label style="color:#1E2A4A"><input class="sr" type="radio" name="shade" value="Ink" data-n="34"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>34<i class="sr"> Ink</i></span></label>
-      <label style="color:#22386B"><input class="sr" type="radio" name="shade" value="Navy" data-n="35"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>35<i class="sr"> Navy</i></span></label>
-      <label style="color:#2450B4"><input class="sr" type="radio" name="shade" value="Cobalt" data-n="36"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>36<i class="sr"> Cobalt</i></span></label>
-      <label style="color:#6C93D6"><input class="sr" type="radio" name="shade" value="Cornflower" data-n="37"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>37<i class="sr"> Cornflower</i></span></label>
-      <label style="color:#A9CBE8"><input class="sr" type="radio" name="shade" value="Sky" data-n="38"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>38<i class="sr"> Sky</i></span></label>
-      <label style="color:#D5E4EE"><input class="sr" type="radio" name="shade" value="Ice" data-n="39"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>39<i class="sr"> Ice</i></span></label>
-      <label style="color:#4D6C8F"><input class="sr" type="radio" name="shade" value="Denim" data-n="40"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>40<i class="sr"> Denim</i></span></label>
-      <label style="color:#1F4C5C"><input class="sr" type="radio" name="shade" value="Petrol" data-n="41"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>41<i class="sr"> Petrol</i></span></label>
-      <label style="color:#1E7474"><input class="sr" type="radio" name="shade" value="Teal" data-n="42"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>42<i class="sr"> Teal</i></span></label>
-      <label style="color:#8FC0B5"><input class="sr" type="radio" name="shade" value="Sea glass" data-n="43"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>43<i class="sr"> Sea glass</i></span></label>
-      <label style="color:#BFE0CC"><input class="sr" type="radio" name="shade" value="Mint" data-n="44"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>44<i class="sr"> Mint</i></span></label>
-      <label style="color:#C3D29B"><input class="sr" type="radio" name="shade" value="Pistachio" data-n="45"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>45<i class="sr"> Pistachio</i></span></label>
-      <label style="color:#77803F"><input class="sr" type="radio" name="shade" value="Olive" data-n="46"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>46<i class="sr"> Olive</i></span></label>
-      <label style="color:#9AA88B"><input class="sr" type="radio" name="shade" value="Sage" data-n="47"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>47<i class="sr"> Sage</i></span></label>
-      <label style="color:#4C7A4A"><input class="sr" type="radio" name="shade" value="Fern" data-n="48"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>48<i class="sr"> Fern</i></span></label>
-      <label style="color:#1E4A35"><input class="sr" type="radio" name="shade" value="Bottle" data-n="49"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>49<i class="sr"> Bottle</i></span></label>
-      <label style="color:#3B4327"><input class="sr" type="radio" name="shade" value="Moss" data-n="50"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>50<i class="sr"> Moss</i></span></label>
-      <label style="color:#F2DC4E"><input class="sr" type="radio" name="shade" value="Lemon" data-n="51"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>51<i class="sr"> Lemon</i></span></label>
-      <label style="color:#C9C2B8"><input class="sr" type="radio" name="shade" value="Stone" data-n="52"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>52<i class="sr"> Stone</i></span></label>
-      <label style="color:#A3978C"><input class="sr" type="radio" name="shade" value="Mushroom" data-n="53"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>53<i class="sr"> Mushroom</i></span></label>
-      <label style="color:#7C6C63"><input class="sr" type="radio" name="shade" value="Taupe" data-n="54"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>54<i class="sr"> Taupe</i></span></label>
-      <label style="color:#BFC3C7"><input class="sr" type="radio" name="shade" value="Dove" data-n="55"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>55<i class="sr"> Dove</i></span></label>
-      <label style="color:#868C92"><input class="sr" type="radio" name="shade" value="Pewter" data-n="56"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>56<i class="sr"> Pewter</i></span></label>
-      <label style="color:#4F575F"><input class="sr" type="radio" name="shade" value="Slate" data-n="57"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>57<i class="sr"> Slate</i></span></label>
-      <label style="color:#303338"><input class="sr" type="radio" name="shade" value="Charcoal" data-n="58"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>58<i class="sr"> Charcoal</i></span></label>
-      <label style="color:#121316"><input class="sr" type="radio" name="shade" value="Black" data-n="59"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>59<i class="sr"> Black</i></span></label>
-      <label style="color:#FAFAFA"><input class="sr" type="radio" name="shade" value="White" data-n="60"><svg viewBox="0 0 140 296" aria-hidden="true"><use href="#tip"/></svg><span>60<i class="sr"> White</i></span></label>
-    </fieldset>
+<section class="w" id="prices">
+<h2>Prices and times</h2>
+<div class="cost">
+<form onsubmit="return false">
+<fieldset><legend>Shape</legend><div class="opts">
+<label><input type="radio" name="shape" value="square"><svg viewBox="0 0 36 64" aria-hidden="true"><path d="M4 58V12Q4 3 9 3H27Q32 3 32 12V58Q18 66 4 58Z"/></svg>Square<small>no extra</small></label><label><input type="radio" name="shape" value="oval" checked><svg viewBox="0 0 36 64" aria-hidden="true"><path d="M4 58V20C4 8 11 2 18 2S32 8 32 20V58Q18 66 4 58Z"/></svg>Oval<small>no extra</small></label><label><input type="radio" name="shape" value="almond"><svg viewBox="0 0 36 64" aria-hidden="true"><path d="M4 58V28C5 14 12 2 18 1C24 2 31 14 32 28V58Q18 66 4 58Z"/></svg>Almond<small>$5</small></label><label><input type="radio" name="shape" value="coffin"><svg viewBox="0 0 36 64" aria-hidden="true"><path d="M4 58V28L10 3Q18 0 26 3L32 28V58Q18 66 4 58Z"/></svg>Coffin<small>$12</small></label>
+</div></fieldset>
+<fieldset><legend>Finish</legend><div class="opts">
+<label><input type="radio" name="finish" value="gloss" checked>Gloss<small>no extra</small></label><label><input type="radio" name="finish" value="matte">Matte<small>$4</small></label><label><input type="radio" name="finish" value="chrome">Chrome<small>$10</small></label>
+</div></fieldset>
+<p class="sum" id="sum" aria-live="polite">$48, 1 hour</p>
+<p id="what">Gel manicure, oval, gloss, in 22 Post box.</p>
+</form>
+<div><table class="list"><tbody>
+<tr><th scope="row">Gel manicure<small>Shape, cuticles, one colour from the wheel, gloss top coat</small></th><td>1 h</td><td>$48</td></tr>
+<tr><th scope="row">Builder gel on your own nails</th><td>1 h 15 min</td><td>$62</td></tr>
+<tr><th scope="row">Builder gel with added length<small>Built on a paper form, no glued tips</small></th><td>2 h</td><td>$88</td></tr>
+<tr><th scope="row">Builder gel refill</th><td>1 h 15 min</td><td>$55</td></tr>
+<tr><th scope="row">Gel on toes</th><td>1 h</td><td>$55</td></tr>
+<tr><th scope="row">File and clear coat<small>No gel, dry in ten minutes</small></th><td>35 min</td><td>$28</td></tr>
+<tr><th scope="row">Taking gel off<small>Free if you are having a new set</small></th><td>20 min</td><td>$15</td></tr>
+<tr><th scope="row">One broken nail<small>Free if we did the set in the last two weeks</small></th><td>10 min</td><td>$6</td></tr>
+<tr><th scope="row">French tips<small>Added to any set</small></th><td>15 min</td><td>$10</td></tr>
+<tr><th scope="row">Painted or pearl detail<small>Added to any set</small></th><td>5 min a nail</td><td>$4 a nail</td></tr>
+</tbody></table>
+<p class="note">Sample prices and times for this demo.</p></div>
+</div>
+</section>
 
-    <div class="near" role="img" aria-label="An open hand with short nails painted in the colour you picked">
-      <svg viewBox="0 500 1100 1000" aria-hidden="true"><filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter><g id="paint-near"><path d="M166.2 1124.3L172.4 1117.7L181.8 1113.0L191.9 1110.0L201.5 1107.9L211.7 1105.8L221.2 1106.4L227.4 1113.5L231.9 1122.4L235.7 1131.5L238.9 1140.8L241.6 1150.4L244.2 1160.0L246.7 1169.7L249.3 1179.5L252.2 1189.2L255.0 1198.9L257.2 1208.6L258.1 1218.3L257.4 1228.1L254.6 1237.6L249.6 1246.2L242.3 1252.9L232.9 1257.2L222.7 1259.2L212.7 1258.8L203.8 1255.6L196.8 1249.3L191.8 1240.3L188.1 1230.3L185.0 1220.6L182.4 1211.0L180.2 1201.6L178.1 1192.2L176.2 1182.8L174.1 1173.2L172.0 1163.5L169.4 1153.4L166.6 1143.1L164.8 1133.0Z" filter="url(#soft)"/><path d="M249.2 968.2L253.9 956.8L261.6 947.6L271.2 941.3L282.7 936.2L295.2 931.9L307.2 930.7L317.2 934.8L325.3 943.2L332.2 953.7L338.4 964.5L344.2 975.1L350.0 985.5L355.9 995.8L362.1 1006.0L368.5 1016.3L374.6 1026.9L379.5 1037.9L383.2 1049.5L385.3 1061.5L385.5 1073.8L382.2 1084.7L374.5 1093.2L364.3 1100.7L353.1 1107.4L341.6 1111.6L330.6 1110.8L320.7 1104.7L312.1 1095.8L304.6 1086.1L297.7 1076.1L291.1 1066.0L284.7 1055.9L278.6 1045.7L272.6 1035.4L266.8 1024.8L261.1 1014.0L255.7 1002.9L251.1 991.5L248.5 979.9Z"/><path d="M400.0 941.1L406.7 929.3L416.0 921.0L426.4 912.8L437.9 903.6L449.8 896.7L461.6 895.3L472.8 900.1L483.3 908.6L492.9 918.5L501.7 928.7L509.9 939.1L517.7 949.6L525.5 960.2L533.4 970.7L541.7 981.0L550.3 991.2L558.7 1001.7L565.9 1012.8L571.3 1025.2L572.9 1038.3L569.1 1050.7L561.1 1061.3L550.6 1069.4L538.4 1074.9L525.3 1078.2L511.9 1079.3L499.3 1077.0L488.3 1070.2L478.4 1060.7L468.9 1051.1L459.8 1041.4L451.0 1031.6L442.5 1021.6L434.2 1011.4L426.3 1000.8L418.6 989.9L411.6 978.5L405.6 966.6L401.0 954.0Z"/><path d="M710.1 953.5L717.2 944.7L726.4 937.3L735.9 930.2L745.8 922.7L756.7 916.7L767.3 917.8L777.2 923.9L786.5 931.7L795.4 939.8L803.9 948.0L812.0 956.4L819.9 965.0L827.6 973.9L835.2 983.0L842.9 992.4L850.4 1002.2L857.1 1012.3L862.0 1022.8L864.3 1033.9L863.1 1045.3L858.7 1056.5L851.6 1066.4L842.3 1074.1L831.4 1078.3L819.5 1079.1L807.2 1078.5L795.9 1075.5L786.3 1069.1L777.8 1060.7L769.8 1051.8L762.0 1042.8L754.4 1033.7L746.9 1024.6L739.5 1015.4L732.2 1006.1L725.2 996.5L718.6 986.5L712.8 976.0L709.2 964.8Z"/><path d="M833.7 817.6L840.8 814.7L850.5 815.4L858.7 818.2L865.8 822.3L872.4 827.2L878.5 832.7L884.2 838.7L889.4 845.2L894.1 852.1L898.3 859.3L901.9 866.9L905.2 874.7L908.2 882.4L911.1 890.0L914.1 897.2L917.2 904.4L920.7 912.1L924.5 920.7L928.2 930.0L928.6 936.8L923.2 937.8L915.4 934.8L907.4 930.3L899.5 926.3L891.9 923.0L884.9 919.2L878.9 914.0L873.7 907.5L869.1 900.3L864.8 892.9L860.7 885.5L856.8 878.3L853.1 871.0L849.5 863.6L846.1 856.2L842.9 848.6L839.7 840.9L836.7 832.9L833.8 824.6Z" filter="url(#soft)"/></g></svg><i class="n-shade"></i><i class="n-shine"></i><i class="n-chrome"></i>
-    </div>
-    <div class="bar" id="bar" aria-hidden="true"></div>
-    <p class="hint">Slide the tips or the strip of colours.</p>
-    <div class="hand">
-      <svg class="photo" viewBox="0 250 1100 344" preserveAspectRatio="xMinYMid slice" role="img" aria-label="A hand with short nails painted in the colour you picked">
-        <defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2=".55"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".3" stop-color="#fff" stop-opacity=".1"/><stop offset=".46" stop-color="#fff" stop-opacity=".9"/><stop offset=".6" stop-color="#fff" stop-opacity=".12"/><stop offset=".8" stop-color="#000" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient></defs>
-        <image data-href="img/nude.jpg" width="1100" height="734"/>
-        <image data-href="img/nails-base.png" width="1100" height="734"/>
-        <g id="paint"><path d="M509.0 360.7C507.9 354.9 510.2 350.3 512.7 346.0C515.2 341.7 519.4 337.2 524.0 334.7C528.6 332.2 535.2 330.6 540.0 331.0C544.8 331.4 548.7 333.8 552.7 337.3C556.7 340.8 560.7 347.3 564.0 352.0C567.3 356.7 570.2 361.2 572.7 365.3C575.1 369.4 578.7 373.3 578.7 376.7C578.7 380.0 576.2 382.4 572.7 385.3C569.1 388.2 562.7 391.2 557.3 394.0C552.0 396.8 545.1 402.1 540.7 402.3C536.2 402.6 534.2 398.9 530.7 395.3C527.1 391.7 522.9 386.4 519.3 380.7C515.7 374.9 510.1 366.4 509.0 360.7Z"/><path d="M462.0 484.0C460.9 477.7 463.0 473.3 465.3 469.3C467.7 465.3 471.7 462.1 476.0 460.0C480.3 457.9 486.2 456.0 491.3 456.7C496.4 457.3 501.4 460.6 506.7 464.0C511.9 467.4 518.0 472.6 522.7 477.3C527.3 482.1 531.6 488.3 534.7 492.7C537.7 497.0 540.7 499.8 541.0 503.3C541.3 506.9 539.7 510.0 536.7 514.0C533.6 518.0 528.4 523.1 522.7 527.3C516.9 531.6 507.6 539.3 502.0 539.7C496.4 540.0 494.3 534.7 489.3 529.3C484.3 523.9 476.6 514.9 472.0 507.3C467.4 499.8 463.1 490.3 462.0 484.0Z"/><path d="M368.7 499.3C367.0 493.6 368.9 488.3 370.7 484.0C372.4 479.7 375.4 475.7 379.3 473.3C383.2 470.9 389.0 469.6 394.0 469.7C399.0 469.8 404.1 471.3 409.3 474.0C414.6 476.7 420.7 481.8 425.3 486.0C430.0 490.2 434.3 495.4 437.3 499.3C440.3 503.2 442.9 505.8 443.3 509.3C443.8 512.9 442.6 516.3 440.0 520.7C437.4 525.0 432.3 531.3 428.0 535.3C423.7 539.4 418.9 545.0 414.0 545.0C409.1 545.0 404.2 539.7 398.7 535.3C393.1 530.9 385.7 524.7 380.7 518.7C375.7 512.7 370.3 505.1 368.7 499.3Z"/><path d="M242.3 522.7C240.0 518.0 242.4 514.4 244.0 511.3C245.6 508.2 248.3 505.7 252.0 504.0C255.7 502.3 261.1 500.8 266.0 501.0C270.9 501.2 276.3 503.2 281.3 505.3C286.3 507.5 291.8 510.9 296.0 514.0C300.2 517.1 304.5 521.1 306.7 524.0C308.8 526.9 309.4 528.1 309.0 531.3C308.6 534.6 307.2 539.0 304.0 543.3C300.8 547.7 294.7 555.8 290.0 557.3C285.3 558.9 281.3 555.7 276.0 552.7C270.7 549.7 263.6 544.3 258.0 539.3C252.4 534.3 244.7 527.3 242.3 522.7Z"/></g>
-        <g id="metal-coat"><path d="M509.0 360.7C507.9 354.9 510.2 350.3 512.7 346.0C515.2 341.7 519.4 337.2 524.0 334.7C528.6 332.2 535.2 330.6 540.0 331.0C544.8 331.4 548.7 333.8 552.7 337.3C556.7 340.8 560.7 347.3 564.0 352.0C567.3 356.7 570.2 361.2 572.7 365.3C575.1 369.4 578.7 373.3 578.7 376.7C578.7 380.0 576.2 382.4 572.7 385.3C569.1 388.2 562.7 391.2 557.3 394.0C552.0 396.8 545.1 402.1 540.7 402.3C536.2 402.6 534.2 398.9 530.7 395.3C527.1 391.7 522.9 386.4 519.3 380.7C515.7 374.9 510.1 366.4 509.0 360.7Z"/><path d="M462.0 484.0C460.9 477.7 463.0 473.3 465.3 469.3C467.7 465.3 471.7 462.1 476.0 460.0C480.3 457.9 486.2 456.0 491.3 456.7C496.4 457.3 501.4 460.6 506.7 464.0C511.9 467.4 518.0 472.6 522.7 477.3C527.3 482.1 531.6 488.3 534.7 492.7C537.7 497.0 540.7 499.8 541.0 503.3C541.3 506.9 539.7 510.0 536.7 514.0C533.6 518.0 528.4 523.1 522.7 527.3C516.9 531.6 507.6 539.3 502.0 539.7C496.4 540.0 494.3 534.7 489.3 529.3C484.3 523.9 476.6 514.9 472.0 507.3C467.4 499.8 463.1 490.3 462.0 484.0Z"/><path d="M368.7 499.3C367.0 493.6 368.9 488.3 370.7 484.0C372.4 479.7 375.4 475.7 379.3 473.3C383.2 470.9 389.0 469.6 394.0 469.7C399.0 469.8 404.1 471.3 409.3 474.0C414.6 476.7 420.7 481.8 425.3 486.0C430.0 490.2 434.3 495.4 437.3 499.3C440.3 503.2 442.9 505.8 443.3 509.3C443.8 512.9 442.6 516.3 440.0 520.7C437.4 525.0 432.3 531.3 428.0 535.3C423.7 539.4 418.9 545.0 414.0 545.0C409.1 545.0 404.2 539.7 398.7 535.3C393.1 530.9 385.7 524.7 380.7 518.7C375.7 512.7 370.3 505.1 368.7 499.3Z"/><path d="M242.3 522.7C240.0 518.0 242.4 514.4 244.0 511.3C245.6 508.2 248.3 505.7 252.0 504.0C255.7 502.3 261.1 500.8 266.0 501.0C270.9 501.2 276.3 503.2 281.3 505.3C286.3 507.5 291.8 510.9 296.0 514.0C300.2 517.1 304.5 521.1 306.7 524.0C308.8 526.9 309.4 528.1 309.0 531.3C308.6 534.6 307.2 539.0 304.0 543.3C300.8 547.7 294.7 555.8 290.0 557.3C285.3 558.9 281.3 555.7 276.0 552.7C270.7 549.7 263.6 544.3 258.0 539.3C252.4 534.3 244.7 527.3 242.3 522.7Z"/></g>
-        <image id="shine" data-href="img/nails-shine.png" width="1100" height="734"/>
-      </svg>
-      <div class="pick">
-        <p class="shade" id="shade"></p>
-        <fieldset class="opts"><legend>Shape</legend><label><input class="sr" type="radio" name="shape" value="almond">Almond</label><label><input class="sr" type="radio" name="shape" value="square">Square</label><label><input class="sr" type="radio" name="shape" value="oval" checked>Oval</label><label><input class="sr" type="radio" name="shape" value="coffin">Coffin</label></fieldset>
-        <fieldset class="opts"><legend>Finish</legend><label><input class="sr" type="radio" name="finish" value="gloss" checked>Gloss</label><label><input class="sr" type="radio" name="finish" value="matte">Matte</label><label><input class="sr" type="radio" name="finish" value="chrome">Chrome</label></fieldset>
-        <p class="sum" id="sum" aria-live="polite"></p>
-        <p class="note">The photo shows short nails. Your shape is on the tips in the chart.</p>
-      </div>
-    </div>
-  </form>
+<picture class="band"><source media="(max-width:700px)" srcset="img/band-m.webp"><img src="img/band-d.webp" alt="Sample nails on the wheel next to fresh strokes of gel" loading="lazy" width="1920" height="820"></picture>
 
-  <section id="prices" class="prices">
-    <h2>Prices</h2>
-    <table>
-      <tbody>
-        <tr><th scope="row"><b>Gel manicure</b> <span>Shape, cuticles, one colour from the chart, gloss top coat</span></th><td>1 h</td><td>$48</td></tr>
-        <tr><th scope="row"><b>Builder gel on your own nails</b> <span>A thicker layer for nails that split or bend</span></th><td>1 h 15 min</td><td>$62</td></tr>
-        <tr><th scope="row"><b>Builder gel with added length</b> <span>Built on a paper form, no glued tips</span></th><td>2 h</td><td>$88</td></tr>
-        <tr><th scope="row"><b>Builder gel refill</b> <span>After three to four weeks, same colour or a new one</span></th><td>1 h 15 min</td><td>$55</td></tr>
-        <tr><th scope="row"><b>Gel on toes</b> <span>With the same colours</span></th><td>1 h</td><td>$55</td></tr>
-        <tr><th scope="row"><b>File and clear coat</b> <span>No gel, dry in ten minutes</span></th><td>35 min</td><td>$28</td></tr>
-        <tr><th scope="row"><b>Taking gel off</b> <span>Soaked and lifted, free if you are having a new set</span></th><td>20 min</td><td>$15</td></tr>
-        <tr><th scope="row"><b>One broken nail</b> <span>If we did the set in the last two weeks it is free</span></th><td>10 min</td><td>$6</td></tr>
-      </tbody>
-    </table>
-    <div>
-      <h3>Added to any set</h3>
-      <table>
-        <tbody>
-          <tr><th scope="row">Almond shape</th><td>10 min</td><td>$5</td></tr>
-          <tr><th scope="row">Coffin shape</th><td>20 min</td><td>$12</td></tr>
-          <tr><th scope="row">Matte top coat</th><td>5 min</td><td>$4</td></tr>
-          <tr><th scope="row">Chrome powder</th><td>15 min</td><td>$10</td></tr>
-          <tr><th scope="row">French tips</th><td>15 min</td><td>$10</td></tr>
-          <tr><th scope="row">Painted or pearl detail</th><td>5 min a nail</td><td>$4 a nail</td></tr>
-        </tbody>
-      </table>
-      <p>Sample prices and times for this demo. Square and oval cost nothing extra.</p>
-    </div>
-  </section>
-
-  <section id="sets" class="sets">
-    <h2>Sets people ask for</h2>
-    <div class="wall">
-      <figure class="g-mauve"><img src="img/mauve.jpg" alt="Mauve gel nails on a white knitted jumper, one white and one silver glitter" width="1100" height="1101" loading="lazy"><figcaption><b>Glitter on one nail<i>, </i></b><span>$52<i>, </i></span><span>1 h 5 min</span></figcaption></figure>
-      <figure class="g-tortoise"><img src="img/tortoise.jpg" alt="Glossy black and tortoiseshell nails against a grey background" width="1100" height="1650" loading="lazy"><figcaption><b>Two tortoiseshell nails on black<i>, </i></b><span>$56<i>, </i></span><span>1 h 10 min</span></figcaption></figure>
-      <figure class="g-french"><img src="img/french.jpg" alt="Natural nails with narrow white French tips, holding a daisy" width="1100" height="1650" loading="lazy"><figcaption><b>French tips<i>, </i></b><span>$58<i>, </i></span><span>1 h 15 min</span></figcaption></figure>
-      <figure class="g-chrome"><img src="img/chrome.jpg" alt="Almond nails with a pink chrome finish in front of orange flowers" width="1100" height="1650" loading="lazy"><figcaption><b>Chrome on almond<i>, </i></b><span>$63<i>, </i></span><span>1 h 25 min</span></figcaption></figure>
-      <figure class="g-pearl"><img src="img/pearl.jpg" alt="Pink nails with raised pearl shell pattern and small gold beads" width="1100" height="1650" loading="lazy"><figcaption><b>Shell pattern and gold beads, three nails<i>, </i></b><span>$60<i>, </i></span><span>1 h 15 min</span></figcaption></figure>
-    </div>
-  </section>
-
-  <section id="before" class="before">
-    <h2>Before you come</h2>
-    <div>
-      <p>Come with bare nails if you can. If you still have gel on from somewhere else, tell us when you book, because taking it off needs another 20 minutes and we would rather not rush it.</p>
-      <p>Not sure between gel and builder gel? If your nails are already strong, gel is enough and it costs less. If they peel or snap before they get past your fingertip, have builder gel, and expect to come back for a refill every three to four weeks.</p>
-      <p><strong>Tell us if gel has ever made your skin itch or blister.</strong> Some people become allergic to it, and it doesn’t go away. We will do a file and clear coat for you, but we won’t put gel on you again.</p>
-      <p>Please don’t peel it off at home. The top layer of your nail comes away with it and takes months to grow back.</p>
-    </div>
-    <img src="img/tools.jpg" alt="Nail scissors, wooden sticks, a file and a small bottle on a grey towel" width="1100" height="731" loading="lazy">
-  </section>
-
-  <section id="hours" class="hours">
-    <h2>Opening hours</h2>
-    <table>
-      <tr><th scope="row">Tuesday to Friday</th><td>11:00 to 20:00</td></tr>
-      <tr><th scope="row">Saturday</th><td>10:00 to 18:00</td></tr>
-      <tr><th scope="row">Sunday, Monday</th><td>closed</td></tr>
-    </table>
-    <p>Studio 2, 18 Sample Row, Petal Lane (made-up address). Appointments only, there are four chairs. The last full set starts two hours before closing.</p>
-  </section>
-  <img class="end" src="img/hero.jpg" alt="A hand with almond nails in clear pink, held against a white cotton sleeve" width="1400" height="1866" loading="lazy">
+<section class="w two">
+<div><h2>Before you come</h2>
+<p><strong>Tell us if gel has ever made your skin itch or blister.</strong> Some people become allergic to it, and it doesn’t go away. We will do a file and clear coat for you instead.</p>
+<p>Please don’t peel it off at home. The top layer of your nail comes away with it and takes months to grow back.</p></div>
+<div id="hours"><h2>Opening hours</h2>
+<table class="hrs"><tbody><tr><th scope="row">Tuesday to Friday</th><td>11:00 to 20:00</td></tr><tr><th scope="row">Saturday</th><td>10:00 to 18:00</td></tr><tr><th scope="row">Sunday, Monday</th><td>closed</td></tr></tbody></table>
+<p>Studio 2, 18 Sample Row, Petal Lane (made-up address). Appointments only, there are four chairs. The last full set starts two hours before closing.</p></div>
+</section>
 </main>
-
-<footer>
-  <p><strong>Petal &amp; Polish is a concept demo, not a real business.</strong> The name, address, hours, services and prices are sample content. Photos are from <a href="https://unsplash.com">Unsplash</a>, credited in CREDITS.txt. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p>
-</footer>
-<script src="chart.js?v=3"></script>
-<script src="look.js?v=3"></script>
+<footer><p><strong>Petal &amp; Polish is a concept demo, not a real business.</strong> The name, address, hours, services and prices are sample content. Website by <a href="https://heipisinging.com/shop">heipisinging.com</a>.</p></footer>
+<script src="page.js?v=8"></script>
+<script src="scene.js?v=8" defer></script>
 </body>
 </html>
